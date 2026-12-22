@@ -1,713 +1,407 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="utf-8">
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-55HCZGML34"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-55HCZGML34');
-</script>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/png" href="favicon.png">
-<link rel="apple-touch-icon" href="favicon.png">
-<title>Josefina Mercado · UX/UI Designer</title>
-<meta name="description" content="Josefina Mercado, UX/UI Designer. Diseño productos digitales claros, accesibles y centrados en las personas.">
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-55HCZGML34');</script>
+<title>Josefina Mercado · Diseño estratégico, CX y UX</title>
+<meta name="description" content="Soluciono problemas a partir de diseño y estrategias: diseño estratégico, experiencia al cliente y productos digitales.">
+<link rel="canonical" href="https://josefinamercado.com.ar/">
+<link rel="icon" href="favicon.ico?v=4" sizes="any">
+<link rel="icon" type="image/png" href="favicon.png?v=4">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://www.josefinamercado.com.ar/">
-<meta property="og:title" content="Josefina Mercado · UX/UI Designer">
-<meta property="og:description" content="Diseño productos digitales claros, accesibles y centrados en las personas. ¡Sumergite en este viaje!">
-<meta property="og:image" content="https://www.josefinamercado.com.ar/img/compartir.jpg?v=2">
+<meta property="og:locale" content="es_AR">
+<meta property="og:url" content="https://josefinamercado.com.ar/">
+<meta property="og:title" content="Josefina Mercado · Diseño estratégico, CX y UX">
+<meta property="og:description" content="Soluciono problemas a partir de diseño y estrategias: diseño estratégico, experiencia al cliente y productos digitales.">
+<meta property="og:image" content="https://josefinamercado.com.ar/img/compartir.jpg?v=3">
 <meta property="og:image:width" content="2400">
 <meta property="og:image:height" content="1260">
-<meta property="og:image:alt" content="Portada del sitio de Josefina Mercado: UX / UI Designer, con planetas que giran con el scroll">
+<meta property="og:image:alt" content="Solución de problemas a partir de diseño y estrategias, entre formas geométricas de colores">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..500;1,6..96,400..500&family=Schibsted+Grotesk:wght@500;600&family=Figtree:wght@500;600&display=swap">
 <style>
-  :root{
-    --ink:#121212;
-    --paper:#FFFFFF;
-    --teal-1:#16302B;   /* verde azulado oscuro (arriba del cielo) */
-    --teal-2:#3E6B62;   /* verde azulado medio */
-    --mint:#BFE8D8;
-    --lavender:#CDBDF5;
-    --lime:#D6FF3A;     /* acento: solo fondos/decoración, nunca texto sobre blanco */
-    --serif:"Bodoni Moda",Georgia,serif;
-    --sans:"Inter",system-ui,sans-serif;
-    --gutter:clamp(16px,3vw,40px);
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{font-family:var(--sans);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;overflow-x:hidden}
-  img{display:block;max-width:100%}
-  a{color:inherit}
-  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-  .skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 14px;z-index:200}
-  .skip:focus{left:8px}
-  :focus-visible{outline:2px solid var(--lime);outline-offset:3px}
+:root{color-scheme:light;--g:max(2.2vw,18px);--c:#111}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#1D3F9C;color:#fff;font:500 17px/1.4 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,p,ul,ol{margin:0;padding:0}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}#marca{border-radius:4px}#marca:focus-visible{outline-width:2px;outline-offset:2px}
+header{position:fixed;z-index:9;inset:0 0 auto;color:var(--c);display:flex;align-items:center;gap:10px 30px;padding:12px var(--g);transition:color .3s;pointer-events:none}
+header>*{pointer-events:auto}
+header button,header a{min-height:44px;display:inline-flex;align-items:center;color:inherit;text-decoration:none}
+#marca{font-weight:600;font-size:19px;white-space:nowrap}
+nav{display:flex;gap:4px 24px;margin:0 auto}
+nav button{position:relative}
+nav button::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:2px;background:currentColor;transform:scaleX(0);transform-origin:0 50%;transition:transform .3s}
+nav [aria-pressed=true]::after{transform:none}
+@media(hover:hover){nav button:hover::after{transform:none}}
+.idi{display:flex;gap:12px}.idi button{opacity:.6}.idi [aria-pressed=true]{opacity:1;text-decoration:underline;text-underline-offset:5px}
+.cta{background:#111;color:#fff!important;border-radius:99px;padding:0 20px;font-weight:600;transition:background .3s,color .3s}
+/* botón-pieza: ocupa tres lugares de la grilla */
+#verp{position:absolute;display:flex;align-items:center;justify-content:space-between;gap:.5em;background:#FE652C;color:#111;text-decoration:none;font-weight:600;letter-spacing:-.03em;white-space:nowrap;border-radius:99vw;padding:0 .3em 0 .95em;opacity:0;transform:scale(.4);transition:transform .6s cubic-bezier(.2,.9,.3,1.25),opacity .3s,border-radius .35s,background .3s}
+#verp.on{opacity:1;transform:none}
+#verp svg{flex:none;height:62%;aspect-ratio:1;background:#111;color:#FE652C;border-radius:50%;padding:.32em;transition:transform .35s,border-radius .35s}
+@media(hover:hover){#verp:hover{border-radius:0}#verp:hover svg{transform:rotate(90deg);border-radius:0}}
+#next{position:fixed;z-index:9;left:50%;bottom:20px;transform:translateX(-50%);display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 22px;border-radius:99px;background:#111;color:#fff;font-weight:600;white-space:nowrap;transition:background .3s,color .3s}
+#next svg{width:14px;height:18px;transition:transform .3s}#next.up svg{transform:rotate(180deg)}.azul #next{background:#85CED1;color:#111}
+@media(hover:hover){#next:hover{background:#01539D;color:#fff}.azul #next:hover{background:#fff;color:#111}}
+@media (prefers-reduced-motion:no-preference){#next path{animation:dn 1.8s ease-in-out infinite}@keyframes dn{50%{transform:translateY(3px)}}}
+.solido #next{left:auto;right:var(--g);transform:none;width:50px;min-height:50px;padding:0;justify-content:center}.solido #next span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.solido header{background:#1D3F9C}.negro header{background:#050505}.negro #next{opacity:0;pointer-events:none;visibility:hidden}
+/* proyectos: la grilla del sitio actual sobre el azul pintado */
+.fila{display:flex;align-items:center;gap:18px;font-size:15px}.fila b{flex:1;height:1px;background:currentColor;opacity:.55}.fila i{width:8px;height:8px;border-radius:9px;border:1.5px solid currentColor;margin-left:-10px}.fila i+i{background:currentColor}
+.bod{font:400 clamp(44px,8vw,124px)/.98 "Bodoni Moda",Didot,serif;text-transform:uppercase;letter-spacing:-.02em}
+#proyectos{position:relative;background:#1D3F9C}
+#proyectos canvas{position:sticky;top:0;display:block;width:100%;height:100vh;height:100svh;margin-bottom:-100vh;margin-bottom:-100svh;pointer-events:none}
+#co{z-index:3}
+#gal{position:relative;z-index:2;padding:110px var(--g) 150px}
+#gal .cab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,21em);gap:18px 5vw;align-items:end;margin:clamp(24px,5vh,56px) 0 clamp(34px,6vh,64px)}
+#obras{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:104px 28px}
+#obras .foto{display:block;aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:#16327f}
+#obras img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+#obras h3{margin:18px 0 0;font:400 clamp(25px,2.2vw,34px)/1.1 "Bodoni Moda",Didot,serif}
+#obras li p{margin:5px 0 14px;font-size:15px}#obras li p a{color:inherit;text-underline-offset:4px}
+.vm{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border:2px solid #fff;border-radius:99px;color:#fff;text-decoration:none;font-weight:600;transition:background .3s,color .3s,border-color .3s}
+#obras .on .vm{background:#85CED1;border-color:#85CED1;color:#111}#obras .on img{transform:scale(1.04)}
+@media(hover:hover){.vm:hover{background:#fff;border-color:#fff;color:#1D3F9C}}
+#obras .cita{grid-column:1/-1;align-self:center;font:400 clamp(23px,2.5vw,38px)/1.25 "Bodoni Moda",Didot,serif;max-width:24em}
+.cita a{color:inherit;text-underline-offset:5px}
+@media(max-width:980px){#gal .cab{grid-template-columns:minmax(0,1fr)}#obras{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){#obras{grid-template-columns:minmax(0,1fr)}#obras .cita{grid-column:auto}}
+/* contacto: misma estructura que el sitio actual, en negro */
+#contacto{position:relative;z-index:4;background:#050505;color:#fff;padding:110px var(--g) 34px}
+#contacto .dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 6vw;margin-top:clamp(28px,6vh,64px)}
+#contacto .dos p{font-size:18px;margin:14px 0 32px}
+#vias{list-style:none;border-bottom:1px solid #fff6}#vias a{display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:52px;border-top:1px solid #fff6;color:#fff;text-decoration:none}#vias span{overflow-wrap:anywhere}#vias small{font-size:14px;color:#bbb}
+@media(hover:hover){#vias a:hover{color:#85CED1}}
+#contacto .bt{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+form label{display:block;font-size:15px;margin-bottom:7px}form div{margin-bottom:20px}
+input,textarea{display:block;width:100%;font:500 17px/1.4 "Schibsted Grotesk",system-ui,sans-serif;color:#fff;background:#141414;border:1px solid #777;border-radius:12px;padding:13px 15px}textarea{min-height:150px;resize:vertical}
+input:focus-visible,textarea:focus-visible{outline:3px solid #85CED1;outline-offset:1px}
+#enviar{min-height:50px;padding:0 28px;border-radius:99px;background:#85CED1;color:#111;font-weight:600;transition:background .3s}
+@media(hover:hover){#enviar:hover{background:#fff}}
+#estado{margin-top:14px!important;font-size:16px!important}#estado a{color:#85CED1;text-underline-offset:4px}
+#gracias{display:flex;justify-content:space-between;align-items:center;gap:40px;margin:clamp(80px,16vh,170px) 0 clamp(40px,8vh,80px)}#gracias .bod{font-size:clamp(36px,6.4vw,96px);max-width:10.5em}
+#arriba{flex:none;width:clamp(120px,14vw,190px);aspect-ratio:1;border-radius:50%;background:#85CED1;color:#111;font-weight:600;line-height:1.15;box-shadow:0 0 60px #85ced155;transition:transform .4s,border-radius .4s}
+@media(hover:hover){#arriba:hover{transform:rotate(-8deg);border-radius:0}}
+#pie{border-top:1px solid #fff3;padding-top:18px;font-size:14px;color:#bbb}
+@media(max-width:820px){#contacto .dos{grid-template-columns:minmax(0,1fr)}#gracias{flex-direction:column;align-items:flex-start}}
+.azul{--c:#fff}.azul .cta{background:#fff;color:#1D3F9C!important}
+@media(max-width:980px){nav{position:absolute;top:64px;left:var(--g);right:var(--g);margin:0;gap:0 10px;font-size:14px;letter-spacing:-.01em;justify-content:space-between;transition:opacity .3s}nav button{min-height:44px;text-align:left;line-height:1.15}nav button::after{bottom:0}.azul nav{opacity:0;pointer-events:none}header{gap:12px}#marca{margin-right:auto;font-size:17px}.cta{padding:0 15px;font-size:15px}.idi{gap:9px;font-size:15px}}
+#hero{height:190vh;height:190svh;background:#F0EEE9;color:#111}
+#fijo{position:sticky;top:0;height:100vh;height:100svh;min-height:460px;overflow:hidden;overflow:clip;background:#F0EEE9}
+#tablero{position:absolute;left:var(--g);right:var(--g);top:76px;bottom:84px}
+h1,#rol,#ofrezco{position:absolute;display:flex;align-items:center;margin:0;letter-spacing:-.045em;font-weight:600;line-height:1}
+#ofrezco{letter-spacing:-.03em;font-weight:500;line-height:1.1}
+.w{display:inline-block;overflow:hidden;overflow:clip;overflow-clip-margin:.02em;padding:.06em .05em .2em 0;margin:-.06em -.05em -.2em 0;vertical-align:top}
+.w>i{display:inline-block;font-style:normal;transform:translateY(125%);transition:transform .7s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--n)*28ms)}
+.on .w>i{transform:none}
+#lienzo{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+@media(max-width:980px){#tablero{top:122px}}
+dialog{border:0;margin:0 0 0 auto;width:min(100%,860px);max-width:none;height:100%;max-height:none;background:#85CED1;color:#111;padding:0;overflow-y:auto}
+dialog::backdrop{background:#1118}
+dialog[open]{animation:ab .55s cubic-bezier(.2,.8,.2,1)}@keyframes ab{from{transform:translateX(100%)}}
+dialog>div{min-height:100%;display:flex;flex-direction:column;gap:clamp(22px,4vh,40px);padding:14px max(3vw,20px) 32px}
+#cerrar{align-self:flex-end;min-height:44px;text-decoration:underline;text-underline-offset:5px}
+dialog h2{font-size:clamp(38px,6vw,76px);line-height:1;letter-spacing:-.045em;font-weight:600}
+#bio{font-size:clamp(18px,1.7vw,23px);line-height:1.4;max-width:34em}
+dialog dl{margin:auto 0 0;display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:0 24px}
+dialog dt,dialog dd{margin:0;border-top:2px solid #111;padding:12px 0 16px}dialog dt{font-weight:600}
+#red{display:flex;flex-wrap:wrap;gap:10px}#red a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:99px;background:#111;color:#fff;text-decoration:none;font-weight:600}
+@media(hover:hover){#red a:hover{background:#01539D}}
+@media(max-width:560px){dialog dl{grid-template-columns:minmax(0,1fr)}dialog dt{padding-bottom:0}dialog dd{border:0;padding-top:2px}}
+@media (prefers-reduced-motion:reduce){#rol{display:none}#hero{height:100vh;height:100svh}}
+#proceso{position:relative;height:440vh;height:440svh}
+#pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+#pin canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#pin h2{position:absolute;left:max(3.5vw,18px);top:84px;margin:0;font:400 clamp(34px,5vw,68px)/1 "Bodoni Moda",Didot,serif;text-transform:uppercase}
+#pasos{list-style:none;margin:0;padding:0}
+#pasos li{position:absolute;left:0;top:0;opacity:0;font:400 clamp(19px,2.6vw,36px)/1.05 "Bodoni Moda",Didot,serif}
+#pasos small{display:block;font:600 clamp(14px,1.2vw,16px)/1.3 Figtree,system-ui,sans-serif}
+#pasos i{display:block;font-size:.62em;margin-top:.05em}
+@media (prefers-reduced-motion:reduce){#proceso{height:100vh;height:100svh}}
 
-  /* ================= MENÚ FIJO ================= */
-  .nav{position:fixed;inset:0 0 auto 0;z-index:100;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px var(--gutter);color:#fff;transition:background .35s,color .35s,box-shadow .35s}
-  .nav.solid{background:rgba(255,255,255,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--ink);box-shadow:0 1px 0 rgba(0,0,0,.06)}
-  .nav .logo{font-family:var(--serif);font-size:24px;text-decoration:none;letter-spacing:.02em}
-  .nav ul{display:flex;align-items:center;gap:clamp(14px,2.2vw,32px);list-style:none}
-  .nav ul a{font-size:12px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;padding:6px 0;border-bottom:1px solid transparent}
-  .nav ul a:hover{border-color:currentColor}
-  .nav ul a.pill{border:1px solid currentColor;line-height:1}
-  .pill{display:inline-flex;align-items:center;gap:8px;border:1px solid currentColor;border-radius:999px;padding:9px 16px!important;font-size:11px!important;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
-  .pill::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--lime)}
-  .pill:hover{background:var(--lime);color:var(--ink);border-color:var(--lime)}
-  .menu-btn{display:none;background:none;border:1px solid currentColor;color:inherit;border-radius:999px;padding:8px 14px;font:500 11px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
-
-  /* ================= INICIO: planetas que giran con el scroll ================= */
-  :root{--violet:#7B5CE6}
-  .hero-track{position:relative;height:560vh}
-  .hero{position:sticky;top:0;height:100vh;min-height:600px;overflow:hidden;background:#F3F2EF}
-  #space{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:1}
-  .hero h1{position:absolute;left:var(--gutter);top:clamp(80px,14vh,140px);z-index:6;color:var(--violet);
-           font-family:var(--serif);font-weight:400;font-size:clamp(54px,10.5vw,170px);line-height:.9;letter-spacing:-.02em;text-transform:uppercase}
-  .hero h1 span{display:block}
-  .hero-foot{position:absolute;left:var(--gutter);top:calc(clamp(80px,14vh,140px) + clamp(54px,10.5vw,170px)*1.95);z-index:6;display:flex;flex-direction:column;align-items:flex-start;gap:20px;color:var(--ink)}
-  .hero-foot p{max-width:40ch;font-size:12px;line-height:1.6;letter-spacing:.1em;text-transform:uppercase;background:rgba(243,242,239,.82);padding:4px 6px;margin-left:-6px}
-  .hero-foot .pill{color:var(--ink);background:#F3F2EF}
-  .hero-foot .pill::before{background:var(--violet)}
-  .hero-foot .pill:hover,.hero-foot .pill:focus-visible{background:var(--violet);color:#fff;border-color:var(--violet)}
-  .hero-foot .pill:hover::before,.hero-foot .pill:focus-visible::before{background:#fff}
-  .lema{position:absolute;inset:0;z-index:8;display:flex;align-items:center;justify-content:center;gap:clamp(18px,3.2vw,56px);
-        margin:0;pointer-events:none;color:#F4F4F0;font-family:var(--serif);font-weight:400;
-        font-size:clamp(34px,6.4vw,110px);line-height:1;letter-spacing:-.01em;text-transform:uppercase}
-  .lema span{display:inline-block;opacity:0;will-change:transform}
-  .dusk{position:absolute;inset:0;z-index:9;opacity:0;pointer-events:none;background:#6B6481}
-  .scroll-cue{position:absolute;right:var(--gutter);bottom:clamp(28px,6vh,64px);z-index:7;display:inline-flex;align-items:center;gap:8px;
-    padding:9px 16px;border:1px solid var(--ink);border-radius:999px;background:rgba(243,242,239,.6);color:var(--ink);
-    font:500 11px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background .25s,color .25s}
-  .scroll-cue:hover,.scroll-cue:focus-visible{background:var(--ink);color:#F3F2EF}
-  .scroll-cue svg{width:10px;height:12px;flex:none;animation:bajar 1.8s ease-in-out infinite}
-  @keyframes bajar{0%,100%{transform:translateY(-2px)}50%{transform:translateY(4px)}}
-  @media (max-width:820px){ .scroll-cue{bottom:calc(24px + env(safe-area-inset-bottom,0px));white-space:nowrap} }
-  @media (prefers-reduced-motion:reduce){ .scroll-cue svg{animation:none} }
-  .nav{color:var(--navc,#121212)}
-  .nav .pill::before{background:var(--violet)}
-  .nav .pill:hover,.nav .pill:focus-visible{background:var(--violet);color:#fff;border-color:var(--violet)}
-  .nav .pill:hover::before,.nav .pill:focus-visible::before{background:#fff}
-
-  /* ================= HERRAMIENTAS: logos flotando entre nubes ================= */
-  .tools{position:relative;overflow:hidden;padding:clamp(70px,12vh,120px) var(--gutter) clamp(90px,14vh,150px);
-    background:radial-gradient(45% 40% at 18% 30%,#D9CFF6,rgba(217,207,246,0) 70%),radial-gradient(40% 45% at 85% 40%,#D3EEE2,rgba(211,238,226,0) 70%),
-               radial-gradient(50% 40% at 50% 95%,#E2DBF8,rgba(226,219,248,0) 70%),linear-gradient(180deg,var(--lavender) 0%,#E3DAF8 22%,#ECF3EF 70%,#F3F1FA 100%)}
-  .tools-sky{position:absolute;left:0;right:0;top:-10%;height:120%;pointer-events:none;opacity:.9;will-change:transform;-webkit-mask:linear-gradient(180deg,transparent 8%,#000 30%);mask:linear-gradient(180deg,transparent 8%,#000 30%)}
-  .tools-sky svg,.tools-front svg{width:100%;height:100%;display:block}
-  /* Nubes de adelante: tapan las herramientas y se van abriendo con el scroll */
-  .tools-front{position:absolute;left:0;width:100%;top:28%;height:80%;z-index:2;pointer-events:none;overflow:hidden;will-change:transform,opacity;
-    -webkit-mask:linear-gradient(180deg,transparent 0,#000 18%,#000 82%,transparent 100%);mask:linear-gradient(180deg,transparent 0,#000 18%,#000 82%,transparent 100%)}
-  /* Las nubes pasan lento por delante de los logos todo el tiempo */
-  .tools-front .drift{display:flex;width:200%;height:100%;animation:nubesPasan 32s linear infinite}
-  .tools-front .drift svg{width:50%;height:100%;flex:none}
-  @keyframes nubesPasan{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-  /* Cada herramienta aparece de a una entre las nubes */
-  .tool{opacity:0;translate:0 60px;scale:.85;transition:opacity .9s ease,translate 1.1s cubic-bezier(.2,.7,.2,1),scale 1.1s cubic-bezier(.2,.7,.2,1)}
-  .tool.on{opacity:1;translate:0 0;scale:1}
-  .tools .label-row,.tools-intro,.tools-list{position:relative;z-index:1}
-  .tools-intro{max-width:46ch;font-family:var(--serif);font-size:clamp(24px,3vw,40px);line-height:1.15;margin-bottom:clamp(50px,9vh,90px)}
-  .tools-list{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(18px,2.6vw,40px) clamp(16px,2.4vw,36px);max-width:1130px;margin:0 auto}
-  .tool{width:clamp(96px,9vw,128px);display:flex;flex-direction:column;align-items:center;gap:10px;
-    animation:flotarTool var(--d,7s) ease-in-out var(--dl,0s) infinite;transform:translateY(var(--dy,0))}
-  .tool .logo{width:100%;aspect-ratio:1;display:grid;place-items:center;background:#fff;border-radius:28px;
-    box-shadow:0 10px 30px rgba(70,60,120,.12),0 2px 6px rgba(0,0,0,.05)}
-  .tool .logo svg{width:46%;height:46%}
-  .tool .logo .tile{width:52%;aspect-ratio:1;border-radius:22%;display:grid;place-items:center}
-  .tool .logo .tile svg{width:62%;height:62%}
-  .tool .word{font:600 clamp(13px,1.15vw,16px)/1.1 var(--sans);text-align:center;padding:0 8px}
-  .tool .name{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#3a3a3a;text-align:center}
-  @keyframes flotarTool{0%,100%{transform:translateY(var(--dy,0)) rotate(-1.2deg)}50%{transform:translateY(calc(var(--dy,0px) - 14px)) rotate(1.2deg)}}
-  @media (max-width:820px){ .tool{animation-name:flotarToolM;transform:translateY(calc(var(--dy,0px)*.35))} .tools-list{gap:22px 14px} }
-  @keyframes flotarToolM{0%,100%{transform:translateY(calc(var(--dy,0px)*.35)) rotate(-1deg)}50%{transform:translateY(calc(var(--dy,0px)*.35 - 8px)) rotate(1deg)}}
-  @media (prefers-reduced-motion:reduce){ .tool{animation:none;opacity:1;translate:none;scale:none} .tools-front .drift{animation:none} }
-
-  /* ================= Espacio en blanco + próximas secciones ================= */
-  .next{min-height:70vh;display:grid;place-items:center;text-align:center;padding:40px var(--gutter);
-        background:linear-gradient(180deg,#fff 0%,var(--lavender) 100%)}
-  .next p{font-family:var(--serif);font-size:clamp(32px,6vw,80px);text-transform:uppercase;letter-spacing:-.01em}
-  .next small{display:block;margin-top:14px;font:400 13px/1.5 var(--sans);letter-spacing:.08em;text-transform:none;color:#3a3a3a}
-
-
-  /* ================= 2. SOBRE MÍ (estilo "The Brief") ================= */
-  .about{position:relative;min-height:100vh;padding:clamp(90px,14vh,140px) var(--gutter) clamp(60px,10vh,100px);
-         background:linear-gradient(180deg,#6B6481 0%,#8A81A6 28%,#B2A7D6 62%,#D3C8FB 100%)}
-  .label-row{display:flex;align-items:center;gap:16px;margin-bottom:clamp(40px,8vh,80px);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
-  .label-row::after{content:"";flex:1;height:1px;background:var(--ink);opacity:.5}
-  .label-row .dots{order:3;display:flex;gap:5px}
-  .label-row .dots i{width:7px;height:7px;border-radius:50%;background:var(--ink);display:block}
-  .label-row .dots i:first-child{background:transparent;border:1px solid var(--ink)}
-  .about-text{font-family:var(--serif);font-weight:400;font-size:clamp(28px,3.6vw,58px);line-height:1.08;letter-spacing:-.01em;text-transform:uppercase;max-width:32ch}
-  .about-text .w{opacity:.2;transition:opacity .25s linear}
-  .about-text .w.on{opacity:1}
-  .about-meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:clamp(48px,9vh,96px);max-width:1100px}
-  .about-meta div{border-top:1px solid rgba(0,0,0,.35);padding-top:14px}
-  .about-meta h3{font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}
-  .about-meta p{font-size:15px;line-height:1.5}
-  @media (max-width:820px){ .about-meta{grid-template-columns:1fr} }
-  @media (prefers-reduced-motion:reduce){ .about-text .w{opacity:1} }
-
-
-  /* ================= 3. EXPERIENCIA (estilo números grandes) ================= */
-  .exp{position:relative;background:linear-gradient(180deg,var(--lavender) 0%,#BFE8D8 30%,#E4F6EE 55%,#F4F2FB 75%,var(--lavender) 100%);overflow:hidden}
-  .exp .label-row{padding:clamp(70px,12vh,120px) var(--gutter) 0;margin-bottom:0}
-  .job{position:relative;min-height:72vh;display:flex;flex-direction:column;justify-content:center;padding:40px var(--gutter)}
-  .job:nth-of-type(1){align-items:flex-start;text-align:left}
-  .job:nth-of-type(2){align-items:center;text-align:center}
-  .job:nth-of-type(3){align-items:flex-end;text-align:right}
-  .job .year{font-family:var(--serif);font-weight:400;font-size:clamp(96px,17vw,260px);line-height:.85;letter-spacing:-.03em;
-             opacity:0;transform:translateY(40px);transition:opacity .9s ease,transform .9s ease}
-  .job .info{max-width:38ch;margin-top:18px;opacity:0;transform:translateY(20px);transition:opacity .9s .15s ease,transform .9s .15s ease}
-  .job.in .year,.job.in .info{opacity:1;transform:none}
-  .job h3{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
-  .job h3 span{font-weight:400}
-  .job p{margin-top:10px;font-size:15px;line-height:1.55}
-  .trail{position:absolute;inset:0;pointer-events:none;z-index:0}
-  .trail path{fill:none;stroke:var(--ink);stroke-opacity:.4;stroke-width:1.2;stroke-dasharray:4 6;vector-effect:non-scaling-stroke}
-  .job > *:not(.trail):not(.star){position:relative;z-index:1}
-  .star .star{position:static;filter:none}
-  .star{position:absolute;width:34px;height:34px;color:var(--lime);filter:drop-shadow(0 0 10px rgba(214,255,58,.9)) drop-shadow(0 0 2px #5a7a00)}
-  .more{text-align:center;padding:20px var(--gutter) 36px}
-  .more-title{font-family:var(--serif);font-size:clamp(48px,7vw,110px);line-height:1;letter-spacing:-.02em}
-  .more-text{max-width:46ch;margin:14px auto 0;font-size:15px;line-height:1.55}
-  .cv-cta{display:flex;justify-content:center;padding:20px var(--gutter) clamp(90px,14vh,140px)}
-  .cv-btn{display:inline-flex;align-items:center;justify-content:center;width:clamp(150px,16vw,200px);aspect-ratio:1;border-radius:50%;
-          background:var(--lime);color:var(--ink);text-decoration:none;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-align:center;
-          box-shadow:0 0 40px rgba(214,255,58,.85),0 0 90px rgba(214,255,58,.45);transition:transform .3s}
-  .cv-btn:hover{transform:scale(1.06)}
-  @media (max-width:820px){ .job{min-height:60vh} .job:nth-of-type(n){align-items:flex-start;text-align:left} .trail{display:none} .job .star{left:auto!important;right:var(--gutter);top:18%!important} }
-  @media (prefers-reduced-motion:reduce){ .job .year,.job .info{opacity:1;transform:none;transition:none} }
-
-
-  /* ================= 4. PROYECTOS (grilla simple) ================= */
-  .work{background:#F7F6F2;padding:clamp(70px,12vh,120px) var(--gutter) clamp(80px,12vh,130px)}
-  .work-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin:-10px 0 clamp(32px,6vh,56px)}
-  .work-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(44px,7vw,110px);line-height:.9;letter-spacing:-.02em;text-transform:uppercase}
-  .work-head p{max-width:34ch;font-size:15px;line-height:1.55}
-  .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px);list-style:none}
-  .card a{display:block;text-decoration:none;color:inherit}
-  .thumb{position:relative;aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:linear-gradient(135deg,#E4F6EE,#E9E1FB)}
-  .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
-  .thumb .ph{position:absolute;inset:0;display:grid;place-items:center;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#555}
-  .thumb .go{position:absolute;right:14px;bottom:14px;display:inline-flex;align-items:center;gap:8px;background:var(--lime);color:var(--ink);border-radius:999px;padding:9px 14px;
-             font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;opacity:0;transform:translateY(8px);transition:opacity .3s,transform .3s}
-  .card a:hover .thumb img,.card a:focus-visible .thumb img{transform:scale(1.04)}
-  .card a:hover .go,.card a:focus-visible .go{opacity:1;transform:none}
-  .card h3{margin-top:14px;font-family:var(--serif);font-weight:400;font-size:clamp(22px,1.9vw,28px);letter-spacing:-.01em}
-  .card .tags{margin-top:4px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#4a4a4a}
-  .work-note{max-width:62ch;margin:clamp(40px,7vh,72px) auto 0;text-align:center}
-  .work-note p{font-family:var(--serif);font-style:italic;font-size:clamp(17px,1.5vw,21px);line-height:1.5;color:#3a3a3a}
-  .work-note a{color:inherit;text-underline-offset:3px}
-  @media (max-width:1000px){ .grid{grid-template-columns:repeat(2,minmax(0,1fr))} }
-  @media (max-width:620px){ .grid{grid-template-columns:1fr} .work-head{flex-direction:column;align-items:flex-start} .thumb .go{opacity:1;transform:none} }
-
-
-  /* ================= 5. CONTACTO ================= */
-  .contact{background:linear-gradient(180deg,#F7F6F2 0%,var(--lavender) 100%);padding:clamp(70px,12vh,120px) var(--gutter) clamp(80px,12vh,120px)}
-  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);align-items:start}
-  .contact h2{font-family:var(--serif);font-weight:400;font-size:clamp(44px,7vw,110px);line-height:.9;letter-spacing:-.02em;text-transform:uppercase}
-  .contact .lead{margin-top:20px;max-width:38ch;font-size:16px;line-height:1.55}
-  .links{list-style:none;margin-top:32px;border-top:1px solid rgba(0,0,0,.25)}
-  .links li{border-bottom:1px solid rgba(0,0,0,.25)}
-  .links a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;text-decoration:none;font-size:15px}
-  .links a span{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#3a3a3a}
-  .links a:hover{padding-left:8px;transition:padding .25s}
-  .social-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
-  .pill.dark{color:var(--ink);padding:13px 20px!important;font-size:11px!important}
-  .form{display:grid;gap:18px}
-  .field label{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}
-  .field input,.field textarea{width:100%;font:16px/1.4 var(--sans);color:var(--ink);background:rgba(255,255,255,.7);border:1px solid rgba(0,0,0,.35);border-radius:12px;padding:14px 16px}
-  .field textarea{min-height:150px;resize:vertical}
-  .field input:focus,.field textarea:focus{outline:2px solid var(--ink);outline-offset:2px;background:#fff}
-  .send{justify-self:start;display:inline-flex;align-items:center;gap:10px;border:0;cursor:pointer;background:var(--ink);color:#fff;border-radius:999px;padding:15px 26px;
-        font:600 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;transition:background .25s,color .25s}
-  .send::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--lime)}
-  .send:hover{background:var(--lime);color:var(--ink)}
-  .send:hover::before{background:var(--ink)}
-  .form-msg{font-size:14px;min-height:1.4em}
-  @media (max-width:820px){ .contact-grid{grid-template-columns:1fr} }
-
-  /* ================= 6. CIERRE ================= */
-  .outro{background:#050505;color:#F4F4F0;padding:clamp(70px,12vh,120px) var(--gutter) 28px}
-  .outro-row{display:flex;justify-content:space-between;align-items:center;gap:32px}
-  .outro h2{font-family:var(--serif);font-weight:400;font-size:clamp(36px,5.6vw,88px);line-height:1;letter-spacing:-.01em;text-transform:uppercase;max-width:16ch}
-  .top-btn{flex:none;display:grid;place-items:center;width:clamp(130px,14vw,190px);aspect-ratio:1;border-radius:50%;background:var(--lime);color:var(--ink);text-decoration:none;
-           font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-align:center;
-           box-shadow:0 0 40px rgba(214,255,58,.7),0 0 100px rgba(214,255,58,.35);transition:transform .3s}
-  .top-btn:hover{transform:scale(1.06)}
-  .outro small{display:block;margin-top:clamp(48px,8vh,80px);padding-top:18px;border-top:1px solid rgba(255,255,255,.2);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#bdbdbd}
-  @media (max-width:820px){ .outro-row{flex-direction:column;align-items:flex-start} }
-
-  /* ================= Celular ================= */
-  @media (max-width:820px){
-    .nav ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:flex-start;gap:4px;padding:16px var(--gutter) 22px;background:rgba(255,255,255,.96);color:var(--ink)}
-    .nav ul.open{display:flex}
-    .nav ul a{font-size:14px;padding:10px 0}
-    .menu-btn{display:inline-block}
-    .hero-track{height:480vh}
-    .hero h1{top:96px}
-    
-    .clouds{left:-70%;width:240%}
-    .lema{flex-direction:column;gap:14px;font-size:clamp(36px,11vw,60px)}
-    .hero-foot{top:calc(96px + clamp(54px,10.5vw,170px)*1.95)}
-  }
-
-  /* Respeta a quienes eligen reducir el movimiento */
-  @media (prefers-reduced-motion:reduce){
-    html{scroll-behavior:auto}
-    .hero-track{height:auto}
-    .hero{position:relative}
-    .clouds{transform:none!important}
-    .bruma,.velo{display:none}
-    .astro .flota{animation:none}
-    .whiteout{display:none}
-    .lema{display:none}
-  }
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<a class="skip" href="#sobre-mi">Ir al contenido</a>
-
-<!-- MENÚ FIJO -->
-<nav class="nav" id="nav" aria-label="Principal">
-  <a class="logo" href="#inicio" aria-label="Josefina Mercado, volver al inicio">JM</a>
-  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menuList">Menú</button>
-  <ul id="menuList">
-    <li><a href="#sobre-mi">Sobre mí</a></li>
-    <li><a href="#experiencia">Experiencia</a></li>
-    <li><a href="#proyectos">Proyectos</a></li>
-    <li><a href="#contacto">Contacto</a></li>
-    <li><a class="pill" href="cv/CV_Josefina_Mercado.pdf" download>Descargar CV</a></li>
-  </ul>
-</nav>
-
+<header id="cab"><a id="marca" href="#hero">Josefina Mercado</a>
+<nav id="menu"><button data-k="0" data-t="m0" aria-pressed="false"></button><button data-k="1" data-t="m1" aria-pressed="false"></button><button data-k="2" data-t="m2" aria-pressed="false"></button><button id="abrir" data-t="yo" aria-haspopup="dialog"></button></nav>
+<div class="idi" role="group" aria-label="Idioma / Language"><button id="es" lang="es" aria-label="Español">ES</button><button id="en" lang="en" aria-label="English">EN</button></div>
+<a class="cta" href="#contacto" data-t="cta"></a></header>
 <main>
-  <!-- 1. INICIO -->
-  <section class="hero-track" id="inicio" aria-label="Inicio">
-    <div class="hero" id="hero">
-      <canvas id="space" aria-hidden="true"></canvas>
-      <h1><span>UX / UI</span><span>Designer</span></h1>
-      <div class="hero-foot">
-        <p>Diseño el viaje de cada usuario: productos digitales claros, accesibles y centrados en las personas.</p>
-        <a class="pill" href="#proyectos">Ver proyectos</a>
-      </div>
-      <a class="scroll-cue" id="scrollCue" href="#sobre-mi" aria-label="Sumergite en este viaje: bajá para explorar el sitio"><svg viewBox="0 0 16 18" aria-hidden="true"><path d="M8 1v15M2 10l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Sumergite en este viaje</a>
-      <p class="lema" id="lema"><span>Diseño</span> <span>&amp;</span> <span>Experiencia</span></p>
-      <div class="dusk" id="dusk" aria-hidden="true"></div>
-    </div>
-  </section>
+<section id="hero"><div id="fijo"><h1 id="tit">Solución de problemas a partir de diseño y estrategias</h1><p id="rol"></p><p id="ofrezco"></p><div id="tablero"></div><a id="verp" href="#proyectos"><span data-t="verp"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><canvas id="lienzo" aria-hidden="true"></canvas></div></section>
+<section id="proceso">
+<div id="pin"><canvas id="cp" aria-hidden="true"></canvas><h2 data-t="proc"></h2>
+<ol id="pasos"><li><small data-t="s1"></small><span data-t="n1"></span><i lang="en">(Insight)</i></li><li><small data-t="s2"></small><span data-t="n2"></span><i lang="en">(Framing)</i></li><li><small data-t="s3"></small><span data-t="n3"></span><i lang="en">(Roadmap)</i></li></ol></div>
+</section>
 
-  <!-- 2. SOBRE MÍ -->
-  <section class="about" id="sobre-mi" aria-labelledby="about-title">
-    <div class="label-row"><span id="about-title">Sobre mí</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></div>
-    <p class="about-text" id="aboutText">Soy Josefina, diseñadora UX/UI con 6 años creando productos digitales para fintech, seguros, salud y e‑commerce. Me apasiona entender a las personas y transformar problemas complejos en experiencias simples.</p>
-    <div class="about-meta">
-      <div><h3>Enfoque</h3><p>Research, flujos, prototipado y Design Systems, siempre con foco en la persona usuaria.</p></div>
-      <div><h3>Formación</h3><p>Diseñadora en Comunicación Visual. Universidad Nacional de La Plata, Argentina. Diplomaturas en Marketing Digital y Accesibilidad.</p></div>
-      <div><h3>Herramientas</h3><p>Figma, Adobe, Maze, FigJam/Miro e IA generativa aplicada al diseño.</p></div>
-    </div>
-  </section>
-
-  <!-- 3. EXPERIENCIA -->
-  <section class="exp" id="experiencia" aria-labelledby="exp-title">
-    <div class="label-row"><span id="exp-title">Últimas 3 experiencias</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></div>
-
-    <article class="job">
-      <svg class="trail" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M46 8 C 54 32, 40 58, 50 94"/></svg>
-      <span class="star" style="left:45%;top:5%"><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0c.6 5.6 2.6 9.5 12 12-9.4 2.5-11.4 6.4-12 12-.6-5.6-2.6-9.5-12-12 9.4-2.5 11.4-6.4 12-12z"/></svg></span>
-      <p class="year">2025</p>
-      <div class="info"><h3>SOOFT Technology · <span>Senior UI Visual Designer</span></h3>
-        <p>Diseñé y documenté el Design System de una plataforma de banca online, para asegurar la consistencia visual en todo el producto.</p></div>
-    </article>
-
-    <article class="job">
-      <svg class="trail" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M84 6 C 78 32, 92 58, 82 94"/></svg>
-      <span class="star" style="left:83%;top:3%"><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0c.6 5.6 2.6 9.5 12 12-9.4 2.5-11.4 6.4-12 12-.6-5.6-2.6-9.5-12-12 9.4-2.5 11.4-6.4 12-12z"/></svg></span>
-      <p class="year">2024</p>
-      <div class="info"><h3>Apex Global Mobility · <span>UX/UI Designer</span></h3>
-        <p>Diseñé flujos e interfaces para usuarios corporativos en un entorno B2B, validados con research y prototipos antes de su implementación.</p></div>
-    </article>
-
-    <article class="job">
-      <svg class="trail" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M24 8 C 32 34, 16 60, 28 92"/></svg>
-      <span class="star" style="left:23%;top:5%"><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0c.6 5.6 2.6 9.5 12 12-9.4 2.5-11.4 6.4-12 12-.6-5.6-2.6-9.5-12-12 9.4-2.5 11.4-6.4 12-12z"/></svg></span>
-      <p class="year">2023</p>
-      <div class="info"><h3>OpenDev Pro · <span>UX/UI Designer</span></h3>
-        <p>Diseñé experiencias digitales para el sector salud, transformando necesidades de negocio en interfaces funcionales y accesibles.</p></div>
-    </article>
-
-    <div class="more">
-      <p class="more-title">Y más…</p>
-      <p class="more-text">Antes, diseñé para seguros, marketplace, e&#8209;commerce y agencias, además de enseñar diseño en la universidad. Conocé toda mi trayectoria en el CV.</p>
-    </div>
-    <div class="cv-cta"><a class="cv-btn" href="cv/CV_Josefina_Mercado.pdf" download>Descargar<br>CV</a></div>
-  </section>
-
-  <!-- 4. PROYECTOS -->
-  <!-- 3b. HERRAMIENTAS: logos flotando en el cielo -->
-  <section class="tools" id="herramientas" aria-labelledby="tools-title">
-    <div class="tools-sky" id="toolsSky" aria-hidden="true">
-      <svg viewBox="0 0 1600 900" preserveAspectRatio="none">
-        <defs>
-          <filter id="ct" x="-10%" y="-10%" width="120%" height="120%">
-            <feTurbulence type="fractalNoise" baseFrequency="0.004 0.008" numOctaves="5" seed="12"/>
-            <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 -1.6 1.3"/>
-            <feGaussianBlur stdDeviation="6"/>
-            <feComposite in2="SourceGraphic" operator="in"/>
-          </filter>
-        </defs>
-        <rect width="1600" height="900" fill="#fff" filter="url(#ct)"/>
-      </svg>
-    </div>
-    <div class="label-row"><span id="tools-title">Herramientas</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></div>
-    <p class="tools-intro">Las herramientas que me acompañan en cada viaje: diseño, inteligencia artificial, research y trabajo en equipo.</p>
-    <ul class="tools-list">
-      <li class="tool" style="--dy:-8px;--d:8.8s;--dl:-3.2s"><span class="logo"><svg viewBox="0 0 38 57" aria-hidden="true"><path fill="#1ABCFE" d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0z"/><path fill="#0ACF83" d="M0 47.5A9.5 9.5 0 0 1 9.5 38H19v9.5a9.5 9.5 0 1 1-19 0z"/><path fill="#FF7262" d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19z"/><path fill="#F24E1E" d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z"/><path fill="#A259FF" d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z"/></svg></span><span class="name">Figma</span></li>
-      <li class="tool" style="--dy:-34px;--d:5.8s;--dl:-4.3s"><span class="logo"><svg viewBox="0 0 240 234" aria-hidden="true"><rect width="240" height="234" rx="42" fill="#001E36"/><text x="120" y="158" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="600" font-size="118" fill="#31A8FF">Ps</text></svg></span><span class="name">Photoshop</span></li>
-      <li class="tool" style="--dy:-8px;--d:7.5s;--dl:-7.3s"><span class="logo"><svg viewBox="0 0 240 234" aria-hidden="true"><rect width="240" height="234" rx="42" fill="#330000"/><text x="120" y="158" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="600" font-size="118" fill="#FF9A00">Ai</text></svg></span><span class="name">Illustrator</span></li>
-      <li class="tool" style="--dy:-20px;--d:5.6s;--dl:-3.5s"><span class="logo"><svg viewBox="0 0 240 234" aria-hidden="true"><rect width="240" height="234" rx="42" fill="#470137"/><text x="120" y="158" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="600" font-size="118" fill="#FF61F6">Xd</text></svg></span><span class="name">Adobe XD</span></li>
-      <li class="tool" style="--dy:-34px;--d:6.3s;--dl:-4.4s"><span class="logo"><svg viewBox="0 0 240 234" aria-hidden="true"><rect width="240" height="234" rx="42" fill="#00005B"/><text x="120" y="158" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="600" font-size="118" fill="#9999FF">Ae</text></svg></span><span class="name">After Effects</span></li>
-      <li class="tool" style="--dy:-34px;--d:8.4s;--dl:-1.0s"><span class="logo"><svg viewBox="0 0 240 234" aria-hidden="true"><rect width="240" height="234" rx="42" fill="#00005B"/><text x="120" y="158" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="600" font-size="118" fill="#9999FF">Pr</text></svg></span><span class="name">Premiere Pro</span></li>
-      <li class="tool" style="--dy:-20px;--d:7.7s;--dl:-4.7s"><span class="logo"><span class="word" style="color:#EB1000">Firefly</span></span><span class="name">Adobe Firefly</span></li>
-      <li class="tool" style="--dy:-34px;--d:7.5s;--dl:-3.2s"><span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#D97757" d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></svg></span><span class="name">Claude</span></li>
-      <li class="tool" style="--dy:-20px;--d:5.7s;--dl:-6.9s"><span class="logo"><span class="word" style="color:#121212">ChatGPT</span></span><span class="name">ChatGPT</span></li>
-      <li class="tool" style="--dy:-8px;--d:7.0s;--dl:-4.3s"><span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#8E75B2" d="M11.04 19.32Q12 21.51 12 24q0-2.49.93-4.68.96-2.19 2.58-3.81t3.81-2.55Q21.51 12 24 12q-2.49 0-4.68-.93a12.3 12.3 0 0 1-3.81-2.58 12.3 12.3 0 0 1-2.58-3.81Q12 2.49 12 0q0 2.49-.96 4.68-.93 2.19-2.55 3.81a12.3 12.3 0 0 1-3.81 2.58Q2.49 12 0 12q2.49 0 4.68.96 2.19.93 3.81 2.55t2.55 3.81"/></svg></span><span class="name">Gemini</span></li>
-      <li class="tool" style="--dy:18px;--d:6.6s;--dl:-6.5s"><span class="logo"><span class="word" style="color:#121212">Midjourney</span></span><span class="name">Midjourney</span></li>
-      <li class="tool" style="--dy:-34px;--d:7.5s;--dl:-5.0s"><span class="logo"><span class="word" style="color:#121212">Magnific</span></span><span class="name">Magnific</span></li>
-      <li class="tool" style="--dy:6px;--d:7.9s;--dl:-3.4s"><span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#190041" d="M6.75 0 1.5 3l5.25 3v6L12 9V3Zm0 12L1.5 15l5.25 3v6L12 21v-6Zm10.5-6L12 8.966 17.25 12v6l5.25-3V9Z"/></svg></span><span class="name">Dovetail</span></li>
-      <li class="tool" style="--dy:-8px;--d:7.1s;--dl:-7.4s"><span class="logo"><span class="tile" style="background:#FFD02F"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#050038" d="M17.392 0H13.9L17 4.808 10.444 0H6.949l3.102 6.3L3.494 0H0l3.05 8.131L0 24h3.494L10.05 6.985 6.949 24h3.494L17 5.494 13.899 24h3.493L24 3.672 17.392 0z"/></svg></span></span><span class="name">Miro</span></li>
-      <li class="tool" style="--dy:-8px;--d:6.5s;--dl:-6.4s"><span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#FF4B4B" d="M20.53 8.118H24v13.258h-3.47V8.118zM5.497 6.094A2.03 2.03 0 0 1 7.524 8.12h3.47a5.503 5.503 0 0 0-5.497-5.497A5.503 5.503 0 0 0 0 8.121h3.47a2.03 2.03 0 0 1 2.027-2.027zm2.027 15.285 3.47-.002V8.12h-3.47v13.258zm8.952-.005v-3.468h-3.47l-2.013.001v3.47l5.483-.003zm0-13.256a2.03 2.03 0 0 1 2.027-2.027V2.62a5.503 5.503 0 0 0-5.497 5.497v9.788h3.47V8.118zm4.055 0H24a5.503 5.503 0 0 0-5.497-5.497v3.47a2.03 2.03 0 0 1 2.027 2.027zM0 21.378h3.47V8.122H0V21.38z"/></svg></span><span class="name">Mural</span></li>
-      <li class="tool" style="--dy:30px;--d:8.2s;--dl:-0.7s"><span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#000000" d="M1.126 16.547c-1.5013-1.4881-1.5013-3.9009 0-5.389l4.0778-4.042c1.2692-1.258 3.205-1.4525 4.6803-.5836.4564.2687.4524.8852.077 1.2573-.3753.372-.988.34-1.4975.1923-.6524-.1891-1.386-.0287-1.9006.4813l-4.0777 4.0419a1.8935 1.8935 0 0 0 0 2.6945c.7506.744 1.9678.744 2.7184 0l8.1555-8.0836c1.5014-1.4882 3.9355-1.4882 5.437 0l4.0778 4.0418c1.5013 1.4881 1.5013 3.901 0 5.389-1.5014 1.4882-3.9356 1.4882-5.437 0l-1.3593-1.3472-1.699 1.684c-1.2692 1.258-3.205 1.4526-4.6804.5837-.4563-.2687-.4523-.8852-.077-1.2573.3754-.372.988-.34 1.4975-.1923.6524.1892 1.386.0287 1.9006-.4813l1.7476-1.7322c.724-.7175 1.8975-.7175 2.6214 0l1.4078 1.3954c.7507.744 1.9678.744 2.7186 0a1.8936 1.8936 0 0 0 0-2.6945l-4.0779-4.0419c-.7507-.744-1.9678-.744-2.7185 0L6.563 16.5471c-1.5014 1.4882-3.9356 1.4881-5.437 0"/></svg></span><span class="name">Maze</span></li>
-      <li class="tool" style="--dy:-8px;--d:7.3s;--dl:-7.0s"><span class="logo"><span class="word" style="color:#0B6BCB">UserTesting</span></span><span class="name">UserTesting</span></li>
-      <li class="tool" style="--dy:30px;--d:7.1s;--dl:-4.9s"><span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#0052CC" d="M11.571 11.513H0a5.218 5.218 0 0 0 5.232 5.215h2.13v2.057A5.215 5.215 0 0 0 12.575 24V12.518a1.005 1.005 0 0 0-1.005-1.005zm5.723-5.756H5.736a5.215 5.215 0 0 0 5.215 5.214h2.129v2.058a5.218 5.218 0 0 0 5.215 5.214V6.758a1.001 1.001 0 0 0-1.001-1.001zM23.013 0H11.455a5.215 5.215 0 0 0 5.215 5.215h2.129v2.057A5.215 5.215 0 0 0 24 12.483V1.005A1.001 1.001 0 0 0 23.013 0Z"/></svg></span><span class="name">Jira</span></li>
-      <li class="tool" style="--dy:-34px;--d:5.9s;--dl:-3.3s"><span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#181717" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></span><span class="name">GitHub</span></li>
-      <li class="tool" style="--dy:-12px;--d:7.4s;--dl:-2.1s"><span class="logo"><span class="word" style="color:#7D2AE8">Canva</span></span><span class="name">Canva</span></li>
-    </ul>
-    <div class="tools-front" id="toolsFront" aria-hidden="true">
-      <svg width="0" height="0" style="position:absolute">
-        <defs>
-          <filter id="ct2" x="0" y="-5%" width="100%" height="110%">
-            <feTurbulence type="fractalNoise" baseFrequency="0.0035 0.006" numOctaves="5" seed="27" stitchTiles="stitch"/>
-            <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 -1.9 1.6"/>
-            <feGaussianBlur stdDeviation="5"/>
-            <feComposite in2="SourceGraphic" operator="in"/>
-          </filter>
-          <rect id="nubeTile" width="1600" height="900" fill="#fff" filter="url(#ct2)"/>
-        </defs>
-      </svg>
-      <div class="drift"><svg viewBox="0 0 1600 900" preserveAspectRatio="none"><use href="#nubeTile"/></svg><svg viewBox="0 0 1600 900" preserveAspectRatio="none"><use href="#nubeTile"/></svg></div>
-    </div>
-  </section>
-
-  <section class="work" id="proyectos" aria-labelledby="work-title">
-    <div class="label-row"><span>Portfolio</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></div>
-    <div class="work-head">
-      <h2 id="work-title">Proyectos</h2>
-      <p>Una selección de productos digitales que diseñé: desde la investigación hasta la interfaz final.</p>
-    </div>
-    <ul class="grid">
-      <li class="card"><a href="https://www.behance.net/gallery/214366041/Vuelos-Globales" target="_blank" rel="noopener">
-        <div class="thumb"><img src="img/vuelos-globales.webp" alt="Portada del caso Vuelos Globales: pantalla de búsqueda de vuelos en un celular" loading="lazy" width="1200" height="900"><span class="go">Ver caso →</span></div>
-        <h3>Vuelos Globales</h3><p class="tags">App mobile · UX/UI</p>
-        <span class="sr-only"> (se abre en Behance, en una pestaña nueva)</span></a></li>
-      <li class="card"><a href="https://www.behance.net/gallery/214473321/Prototipo-Vuelos-Globales" target="_blank" rel="noopener">
-        <div class="thumb"><img src="img/prototipo.webp" alt="Portada del prototipo de Vuelos Globales" loading="lazy" width="1200" height="900"><span class="go">Ver caso →</span></div>
-        <h3>Prototipo Vuelos Globales</h3><p class="tags">Prototipo interactivo · Figma</p>
-        <span class="sr-only"> (se abre en Behance, en una pestaña nueva)</span></a></li>
-      <li class="card"><a href="https://www.behance.net/gallery/214699613/Work-in-progress-Design-System" target="_blank" rel="noopener">
-        <div class="thumb"><img src="img/design-system.webp" alt="Portada del Design System con tokens, átomos, moléculas, organismos, plantillas y páginas" loading="lazy" width="1200" height="900"><span class="go">Ver caso →</span></div>
-        <h3>Design System</h3><p class="tags">Proyecto propio · Atomic Design</p>
-        <span class="sr-only"> (se abre en Behance, en una pestaña nueva)</span></a></li>
-      <li class="card"><a href="https://www.behance.net/gallery/252510209/Auditoria-de-usabilidad-BBVA-App" target="_blank" rel="noopener">
-        <div class="thumb"><img src="img/auditoria-bbva.webp" alt="Portada de la auditoría de usabilidad de la app BBVA Argentina" loading="lazy" width="1200" height="900"><span class="go">Ver caso →</span></div>
-        <h3>Auditoría de usabilidad</h3><p class="tags">App BBVA Argentina · Research</p>
-        <span class="sr-only"> (se abre en Behance, en una pestaña nueva)</span></a></li>
-      <li class="card"><a href="https://www.behance.net/gallery/201702707/Proyecto-para-SURA-seguros" target="_blank" rel="noopener">
-        <div class="thumb"><img src="img/sura.webp" alt="Plataforma de endosos de Seguros Sura en una ventana de navegador" loading="lazy" width="1200" height="900"><span class="go">Ver caso →</span></div>
-        <h3>Sura</h3><p class="tags">Seguros · Plataforma web</p>
-        <span class="sr-only"> (se abre en Behance, en una pestaña nueva)</span></a></li>
-      <li class="card"><a href="https://www.behance.net/gallery/201707347/Proyecto-para-Corebiz-Caf-Martinez" target="_blank" rel="noopener">
-        <div class="thumb"><img src="img/cafe-martinez.webp" alt="Sitio mobile de Café Martinez en un celular" loading="lazy" width="1200" height="900"><span class="go">Ver caso →</span></div>
-        <h3>Café Martinez</h3><p class="tags">E-commerce · Mobile</p>
-        <span class="sr-only"> (se abre en Behance, en una pestaña nueva)</span></a></li>
-      <li class="card"><a href="https://www.behance.net/gallery/89219879/Canguro-Website" target="_blank" rel="noopener">
-        <div class="thumb"><img src="img/canguro.webp" alt="Pantalla del cotizador de envíos de Canguro con ilustraciones" loading="lazy" width="1200" height="900"><span class="go">Ver caso →</span></div>
-        <h3>Canguro Envíos</h3><p class="tags">Cotizador web · UX/UI</p>
-        <span class="sr-only"> (se abre en Behance, en una pestaña nueva)</span></a></li>
-      <li class="card"><a href="https://www.behance.net/gallery/100813479/Rosen-Chile" target="_blank" rel="noopener">
-        <div class="thumb"><img src="img/rosen-chile.webp" alt="Home del sitio de Rosen Chile en una laptop" loading="lazy" width="1200" height="900"><span class="go">Ver caso →</span></div>
-        <h3>Rosen Chile</h3><p class="tags">E-commerce · Desktop</p>
-        <span class="sr-only"> (se abre en Behance, en una pestaña nueva)</span></a></li>
-      <li class="card"><a href="https://www.behance.net/gallery/100797997/PUPE-E-Commerce" target="_blank" rel="noopener">
-        <div class="thumb"><img src="img/pupe.webp" alt="Home del e-commerce de Pupé" loading="lazy" width="1200" height="900"><span class="go">Ver caso →</span></div>
-        <h3>Pupé</h3><p class="tags">E-commerce · UX/UI</p>
-        <span class="sr-only"> (se abre en Behance, en una pestaña nueva)</span></a></li>
-      <li class="card"><a href="https://www.behance.net/gallery/89153065/Nuevo-Club" target="_blank" rel="noopener">
-        <div class="thumb"><img src="img/club-de-vino.webp" alt="Pantalla de inicio de la app Club de Vino" loading="lazy" width="1200" height="900"><span class="go">Ver caso →</span></div>
-        <h3>Club de Vino</h3><p class="tags">App · UX/UI</p>
-        <span class="sr-only"> (se abre en Behance, en una pestaña nueva)</span></a></li>
-    </ul>
-    <blockquote class="work-note">
-      <p>“Estos son solo algunos de los proyectos en los que trabajé. Muchos de los que desarrollé dentro de empresas son confidenciales y no pueden publicarse. Si querés conocer más, <a href="#contacto">te espero en el contacto</a>.”</p>
-    </blockquote>
-  </section>
-
-  <!-- 5. CONTACTO -->
-  <section class="contact" id="contacto" aria-labelledby="contact-title">
-    <div class="label-row"><span>Contacto</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></div>
-    <div class="contact-grid">
-      <div>
-        <h2 id="contact-title">Hablemos</h2>
-        <p class="lead">Disponible para que me contactes.</p>
-        <ul class="links">
-          <li><a href="mailto:josefinamercado1987@gmail.com">josefinamercado1987@gmail.com <span>Mail</span></a></li>
-          <li><a href="https://wa.me/5492995522353" target="_blank" rel="noopener">+54 9 299 552-2353 <span>WhatsApp</span></a></li>
-          <li><a href="https://www.linkedin.com/in/josefinamercado1987" target="_blank" rel="noopener">linkedin.com/in/josefinamercado1987 <span>LinkedIn</span></a></li>
-          <li><a href="https://www.behance.net/josefinamercado" target="_blank" rel="noopener">behance.net/josefinamercado <span>Behance</span></a></li>
-        </ul>
-        <div class="social-btns">
-          <a class="pill dark" href="https://www.behance.net/josefinamercado" target="_blank" rel="noopener">Ver Behance ↗</a>
-          <a class="pill dark" href="https://www.linkedin.com/in/josefinamercado1987" target="_blank" rel="noopener">Ver LinkedIn ↗</a>
-        </div>
-      </div>
-
-      <!-- El formulario envía los mensajes a tu Gmail mediante Web3Forms (gratis). -->
-      <form class="form" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
-        <input type="hidden" name="access_key" value="a868d27c-b1f5-4f94-a2e1-9b2204d10101">
-        <input type="hidden" name="subject" value="Nuevo mensaje desde tu portfolio">
-        <input type="hidden" name="from_name" value="Portfolio Josefina Mercado">
-        <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
-        <div class="field"><label for="f-name">Nombre</label><input id="f-name" name="nombre" type="text" autocomplete="name" required></div>
-        <div class="field"><label for="f-mail">Mail</label><input id="f-mail" name="email" type="email" autocomplete="email" required></div>
-        <div class="field"><label for="f-msg">Mensaje</label><textarea id="f-msg" name="mensaje" required></textarea></div>
-        <button class="send" type="submit">Enviar mensaje</button>
-        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
-      </form>
-    </div>
-  </section>
+<section id="proyectos"><canvas id="cw" aria-hidden="true"></canvas><canvas id="co" aria-hidden="true"></canvas><div id="gal"><div class="fila"><span>Portfolio</span><b></b><i></i><i></i><i></i></div><div class="cab"><h2 class="bod" data-t="obras"></h2><p data-t="sel"></p></div><ol id="obras"></ol></div></section>
+<section id="contacto"><div class="fila"><span data-t="con"></span><b></b><i></i><i></i><i></i></div>
+<div class="dos"><div><h2 class="bod" data-t="cta"></h2><p data-t="disp"></p><ul id="vias"><li><a href="mailto:josefinamercado1987@gmail.com"><span>josefinamercado1987@gmail.com</span><small>Mail</small></a></li><li><a href="https://wa.me/5492995522353" target="_blank" rel="noopener"><span>+54 9 299 552-2353</span><small>WhatsApp</small></a></li><li><a href="https://www.linkedin.com/in/josefinamercado1987" target="_blank" rel="noopener"><span>linkedin.com/in/josefinamercado1987</span><small>LinkedIn</small></a></li><li><a href="https://www.behance.net/josefinamercado" target="_blank" rel="noopener"><span>behance.net/josefinamercado</span><small>Behance</small></a></li></ul><div class="bt"><a class="vm" href="https://www.behance.net/josefinamercado" target="_blank" rel="noopener" data-t="vb"></a><a class="vm" href="https://www.linkedin.com/in/josefinamercado1987" target="_blank" rel="noopener" data-t="vl"></a></div></div>
+<!-- El formulario envía los mensajes a tu Gmail mediante Web3Forms (gratis). -->
+<form id="form" action="https://api.web3forms.com/submit" method="POST"><input type="hidden" name="access_key" value="a868d27c-b1f5-4f94-a2e1-9b2204d10101"><input type="hidden" name="subject" value="Nuevo mensaje desde tu portfolio"><input type="hidden" name="from_name" value="Portfolio Josefina Mercado"><input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off"><div><label for="nombre" data-t="fn"></label><input id="nombre" name="nombre" autocomplete="name" required></div><div><label for="correo">Mail</label><input id="correo" name="email" type="email" autocomplete="email" required></div><div><label for="mensaje" data-t="fm"></label><textarea id="mensaje" name="mensaje" required></textarea></div><button id="enviar" data-t="env"></button><p id="estado" role="status"></p></form></div>
+<div id="gracias"><h2 class="bod" data-t="gra"></h2><button id="arriba" data-t="arr"></button></div><p id="pie" data-t="pie"></p></section>
+<button id="next"><span></span><svg viewBox="0 0 14 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 2v13M2 10l5 5 5-5"/></svg></button>
 </main>
-
-<!-- 6. CIERRE -->
-<footer class="outro">
-  <div class="outro-row">
-    <h2>Gracias por acompañarme en este viaje.</h2>
-    <a class="top-btn" href="#inicio">Volver<br>arriba</a>
-  </div>
-  <small>© 2026 Josefina Mercado · Diseñado por mí · Hecho con vibecoding a través de Claude.ai</small>
-</footer>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<dialog id="yo" aria-labelledby="yot"><div><button id="cerrar" data-t="cerrar"></button><h2 id="yot" data-t="yot"></h2><p id="bio" data-t="bio"></p><dl><dt data-t="d1"></dt><dd data-t="e1"></dd><dt data-t="d2"></dt><dd data-t="e2"></dd><dt data-t="d3"></dt><dd data-t="e3"></dd></dl><div id="red"><a href="https://www.linkedin.com/in/josefinamercado1987" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.behance.net/josefinamercado" target="_blank" rel="noopener">Behance</a><a href="cv/CV_Josefina_Mercado.pdf" target="_blank" rel="noopener" data-t="cv"></a></div></div></dialog>
 <script>
-  // Menú: fondo blanco al bajar + botón para celular
-  (function(){
-    var nav=document.getElementById('nav'), btn=document.getElementById('menuBtn'), list=document.getElementById('menuList');
-    function onScroll(){ var t=document.querySelector('.hero-track'); nav.classList.toggle('solid', window.scrollY > t.offsetTop+t.offsetHeight-window.innerHeight*0.5); }
-    window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
-    btn.addEventListener('click', function(){
-      var open=list.classList.toggle('open'); btn.setAttribute('aria-expanded', open);
-      nav.classList.add('solid');
-    });
-    list.addEventListener('click', function(e){ if(e.target.tagName==='A'){ list.classList.remove('open'); btn.setAttribute('aria-expanded', false); }});
-  })();
-
-  // Inicio: dos esferas de líneas que giran con el scroll, el fondo se oscurece,
-  // se convierten en planetas y al final queda el cielo estrellado que da paso a "Sobre mí"
-  (function(){
-    var hero=document.getElementById('hero'), track=document.querySelector('.hero-track'), canvas=document.getElementById('space'),
-        title=document.querySelector('.hero h1'), foot=document.querySelector('.hero-foot'), dusk=document.getElementById('dusk'),
-        words=[].slice.call(document.querySelectorAll('#lema span')), root=document.documentElement,
-        reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches, mobile=window.matchMedia('(max-width:820px)');
-    function clamp(v){return Math.max(0,Math.min(1,v));}
-    function ease(t){return t*t*(3-2*t);}
-    function s(P,a,b){return ease(clamp((P-a)/(b-a)));}
-    function mix(c1,c2,t){return c1.map(function(v,i){return Math.round(v+(c2[i]-v)*t);});}
-    var LIGHT=[243,242,239], GRAY=[119,118,121], BLACK=[0,0,0];
-    var P=0;
-    function progress(){ return clamp(-track.getBoundingClientRect().top/(track.offsetHeight-window.innerHeight)); }
-
-    // Botón "Sumergite en este viaje": solo al entrar; se va apenas empezás a bajar
-    var cue=document.getElementById('scrollCue');
-    function cueUpdate(){ var o=1-s(progress(),0,.035); cue.style.opacity=o; cue.style.pointerEvents=o<.1?'none':'auto'; }
-    cue.addEventListener('click',function(e){ e.preventDefault(); window.scrollBy({top:window.innerHeight*0.9,behavior:reduce?'auto':'smooth'}); });
-    window.addEventListener('scroll',cueUpdate,{passive:true}); cueUpdate();
-
-    if (!window.THREE){ return; }
-    var renderer;
-    try { renderer=new THREE.WebGLRenderer({canvas:canvas,antialias:true,alpha:true}); } catch(e){ return; }
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
-    renderer.outputEncoding=THREE.sRGBEncoding;
-    var scene=new THREE.Scene(), camera=new THREE.PerspectiveCamera(30,1,0.1,200);
-    camera.position.set(0,0,16);
-    scene.add(new THREE.AmbientLight(0xffffff,0.03));
-    // Luz entre los dos planetas: ilumina los bordes que se miran y deja el resto en sombra
-    var sun=new THREE.DirectionalLight(0xffffff,3.0); sun.position.set(5,2.5,2.2); scene.add(sun);
-    var rim=new THREE.DirectionalLight(0xd9ccff,0.25); rim.position.set(-6,-2,-4); scene.add(rim);
-
-    var tex=new THREE.TextureLoader().load('img/planeta.webp');
-    tex.encoding=THREE.sRGBEncoding; tex.anisotropy=4;
-
-    // Líneas de latitud y longitud (como el globo de alambre de la plantilla)
-    function wireGeometry(){
-      var pts=[], seg=160, i, k, a, b;
-      for (var lat=-78; lat<=78; lat+=12){
-        var phi=lat*Math.PI/180, r=Math.cos(phi), y=Math.sin(phi);
-        for (k=0;k<seg;k++){ a=k/seg*Math.PI*2; b=(k+1)/seg*Math.PI*2;
-          pts.push(r*Math.cos(a),y,r*Math.sin(a), r*Math.cos(b),y,r*Math.sin(b)); }
-      }
-      for (i=0;i<24;i++){
-        var th=i/24*Math.PI*2;
-        for (k=0;k<seg/2;k++){ a=-Math.PI/2+k/(seg/2)*Math.PI; b=-Math.PI/2+(k+1)/(seg/2)*Math.PI;
-          pts.push(Math.cos(a)*Math.cos(th),Math.sin(a),Math.cos(a)*Math.sin(th), Math.cos(b)*Math.cos(th),Math.sin(b),Math.cos(b)*Math.sin(th)); }
-      }
-      var g=new THREE.BufferGeometry(); g.setAttribute('position',new THREE.Float32BufferAttribute(pts,3)); return g;
-    }
-    var wireGeo=wireGeometry(), sphereGeo=new THREE.SphereGeometry(1,96,64);
-    function planet(tilt,offset){
-      var outer=new THREE.Group(), spin=new THREE.Group();
-      var mat=new THREE.MeshStandardMaterial({map:tex,color:0xffffff,roughness:1,metalness:0,transparent:true,opacity:0});
-      var mesh=new THREE.Mesh(sphereGeo,mat);
-      var lmat=new THREE.LineBasicMaterial({color:0x141414,transparent:true,opacity:1});
-      var wire=new THREE.LineSegments(wireGeo,lmat); wire.scale.setScalar(1.004);
-      spin.add(mesh); spin.add(wire); outer.add(spin); outer.rotation.z=tilt; outer.rotation.x=.35;
-      scene.add(outer);
-      return {outer:outer,spin:spin,mat:mat,lmat:lmat,offset:offset};
-    }
-    var A=planet(.42,0), B=planet(-.55,2.1);
-
-    // Estrellas: dos capas, chicas y grandes, con brillo suave
-    function starSprite(){
-      var c=document.createElement('canvas'); c.width=c.height=64; var x=c.getContext('2d');
-      var g=x.createRadialGradient(32,32,0,32,32,32); g.addColorStop(0,'rgba(255,255,255,1)'); g.addColorStop(.35,'rgba(255,255,255,.55)'); g.addColorStop(1,'rgba(255,255,255,0)');
-      x.fillStyle=g; x.fillRect(0,0,64,64); return new THREE.CanvasTexture(c);
-    }
-    var sprite=starSprite(), seed=11;
-    function rnd(){ seed=seed*16807%2147483647; return (seed-1)/2147483646; }
-    function stars(n,size){
-      var p=[]; for (var i=0;i<n;i++){ p.push((rnd()-.5)*60,(rnd()-.5)*36,-6-rnd()*24); }
-      var g=new THREE.BufferGeometry(); g.setAttribute('position',new THREE.Float32BufferAttribute(p,3));
-      var m=new THREE.PointsMaterial({size:size,map:sprite,transparent:true,opacity:0,depthWrite:false,sizeAttenuation:true});
-      var pts=new THREE.Points(g,m); scene.add(pts); return pts;
-    }
-    var starsSmall=stars(520,.22), starsBig=stars(70,.45);
-
-    var hw=1, hv=1;
-    function resize(){
-      var w=hero.clientWidth, h=hero.clientHeight;
-      renderer.setSize(w,h,false); camera.aspect=w/h; camera.updateProjectionMatrix();
-      hv=Math.tan(camera.fov*Math.PI/360)*camera.position.z; hw=hv*camera.aspect;
-    }
-
-    // Recorrido de cada planeta: [P, x, y, radio] en unidades de pantalla
-    function path(keys,P){
-      for (var i=0;i<keys.length-1;i++){
-        var a=keys[i], b=keys[i+1];
-        if (P<=b[0]){ var t=ease(clamp((P-a[0])/(b[0]-a[0]))); return [a[1]+(b[1]-a[1])*t, a[2]+(b[2]-a[2])*t, a[3]+(b[3]-a[3])*t]; }
-      }
-      var l=keys[keys.length-1]; return [l[1],l[2],l[3]];
-    }
-    // Cada punto: [P, x, y, radio] en unidades reales de la escena (dependen del tamaño de pantalla)
-    function keysA(u){ var r=.86*u; return [[0,-.3*hw,-.9*hv,.78*u],[.12,-.31*hw,-.8*hv,.8*u],[.3,-.4*hw,.12*hv,.98*u],[.55,-r*1.01,.02*hv,r],[.68,-.3*hw,.22*hv,1.3*u],[.82,-1.9*hw,1.2*hv,1.6*u],[1,-1.9*hw,1.2*hv,1.6*u]]; }
-    function keysB(u){ var r=.86*u; return [[0,.66*hw,-1.0*hv,.82*u],[.3,.58*hw,-.58*hv,.86*u],[.55,r*1.01,-.02*hv,r],[.66,1.9*hw,.7*hv,1.1*u],[1,2.4*hw,.9*hv,1.1*u]]; }
-    function place(p,keys,P){
-      var u=Math.min(hv,hw*1.1), v=path(keys(u),P);
-      p.outer.position.set(v[0], v[1], 0); p.outer.scale.setScalar(v[2]);
-    }
-
-    function update(time){
-      P=progress();
-      var bg = P<.3 ? mix(LIGHT,GRAY,s(P,.13,.3)) : mix(GRAY,BLACK,s(P,.3,.42));
-      hero.style.background='rgb('+bg.join(',')+')';
-      var lightBg = P<.2;
-      root.style.setProperty('--navc', lightBg ? '#121212' : '#F4F4F0');
-      title.style.opacity=1-s(P,.02,.14); foot.style.opacity=1-s(P,.01,.11);
-      foot.style.visibility = P>.12 ? 'hidden' : 'visible';
-      var texOp=s(P,.22,.4), wireOp=1-s(P,.4,.52), starOp=s(P,.16,.3);
-      [A,B].forEach(function(p){ p.mat.opacity=texOp; p.mat.visible=texOp>0.001; p.lmat.opacity=wireOp; p.lmat.visible=wireOp>0.001;
-        p.spin.rotation.y=p.offset+P*4.2+(reduce?0:time*0.00004); });
-      starsSmall.material.opacity=starOp*.85; starsBig.material.opacity=starOp;
-      starsSmall.rotation.z=P*.25; starsBig.rotation.z=P*.18;
-      place(A,keysA,P); place(B,keysB,P);
-      dusk.style.opacity=s(P,.9,1);
-      // "Diseño & Experiencia" aparece entre las estrellas
-      var q=s(P,.74,.88), out=1-s(P,.92,.98), w=window.innerWidth, h=window.innerHeight, e=1-Math.pow(1-q,3), m=mobile.matches;
-      var from=m ? [[-w*.18,h*.45,-28],[0,h*.5,-50],[w*.18,h*.55,24]] : [[-w*.28,h*.32,-30],[0,h*.38,-55],[w*.26,h*.34,25]];
-      words.forEach(function(el,i){ var f=from[i], k=1-e;
-        el.style.opacity=clamp(q*2.2)*out;
-        el.style.filter='blur('+((1-e)*12).toFixed(1)+'px)';
-        el.style.transform='translate('+(f[0]*k)+'px,'+(f[1]*k)+'px) rotate('+(f[2]*k)+'deg)'; });
-      renderer.render(scene,camera);
-    }
-    function loop(t){ update(t||0); if(!reduce) requestAnimationFrame(loop); }
-    window.addEventListener('resize',function(){ resize(); update(performance.now()); });
-    if (reduce) window.addEventListener('scroll',function(){ update(0); },{passive:true});
-    resize(); loop(0);
-  })();
+{
+const $=i=>document.getElementById(i);
+const rm=matchMedia('(prefers-reduced-motion: reduce)'),mix=(a,b,t)=>a+(b-a)*t,cl=(v,a,b)=>Math.max(a,Math.min(b,v)),ease=t=>t*t*(3-2*t);
+const rnd=n=>{const s=Math.sin(n*127.1+11.7)*43758.5453;return s-Math.floor(s)};
+const noise=x=>{const i=Math.floor(x),f=ease(x-i);return mix(rnd(i),rnd(i+1),f)};
 
 
-  // Herramientas: nubes con leve movimiento y logos que aparecen de a uno al bajar
-  (function(){
-    var sec=document.getElementById('herramientas'); if(!sec) return;
-    var tools=[].slice.call(sec.querySelectorAll('.tool')), sky=document.getElementById('toolsSky'), front=document.getElementById('toolsFront');
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches){ tools.forEach(function(t){t.classList.add('on');}); return; }
-    function clamp(v){return Math.max(0,Math.min(1,v));}
-    function update(){
-      var r=sec.getBoundingClientRect(), h=window.innerHeight;
-      var p=clamp((h-r.top)/(r.height+h*0.2));          // 0 cuando asoma, 1 cuando termina
-      sky.style.transform='translateY('+(-p*90)+'px)';
-      front.style.transform='translateY('+(p*120)+'px)';
-      front.style.opacity=1-clamp((p-0.3)/0.5)*0.45;   // las nubes se aclaran un poco pero siguen pasando
-      var n=Math.round(clamp((p-0.18)/0.42)*tools.length);
-      tools.forEach(function(t,i){ t.classList.toggle('on', i<n); });
-    }
-    window.addEventListener('scroll',update,{passive:true}); window.addEventListener('resize',update); update();
-  })();
+const CAP=1500,GL={"1": [869, "M360 2V1496H134V1500H550V2ZM100 0V4H770V0Z"], "2": [1099, "M80 0V130L562 557Q689 669 738 814Q788 959 788 1100Q788 1207 749 1298Q710 1388 642 1444Q574 1499 488 1499Q367 1499 275 1446Q183 1393 138 1294Q93 1194 113 1054H109Q109 1084 126 1109Q144 1134 172 1149Q201 1164 234 1164Q264 1164 292 1150Q319 1137 337 1112Q355 1087 355 1052Q355 1012 338 984Q322 955 294 940Q265 924 230 924Q195 924 169 941Q143 958 128 988Q112 1017 107 1054Q87 1201 137 1305Q187 1409 294 1464Q401 1520 550 1520Q691 1520 789 1466Q887 1413 938 1326Q988 1239 988 1139Q988 1064 964 1000Q941 937 904 884Q866 831 822 786Q777 742 735 705L144 180H1025V330H1029V0Z"], "3": [1041, "M462 -20Q320 -20 229 22Q138 64 94 130Q50 196 50 268Q50 330 84 363Q118 396 170 396Q216 396 246 368Q277 339 277 285Q277 253 261 230Q245 206 220 193Q194 180 164 180Q135 180 110 192Q84 203 68 223Q52 243 52 268H54Q54 196 96 134Q137 71 219 32Q301 -6 422 -6Q541 -6 616 50Q690 106 725 198Q760 291 760 400Q760 467 746 538Q731 610 690 672Q649 733 571 771Q493 809 366 809V812Q547 812 664 779Q780 746 845 689Q910 632 936 558Q962 483 962 400Q962 303 924 225Q886 147 818 92Q750 38 659 9Q568 -20 462 -20ZM366 810V813Q485 813 553 845Q621 877 652 930Q684 984 692 1050Q700 1115 700 1182Q700 1256 684 1316Q667 1376 635 1419Q603 1462 557 1485Q511 1508 452 1508Q386 1508 325 1487Q264 1466 216 1429Q169 1392 141 1345Q113 1298 113 1245H111Q111 1275 129 1296Q147 1317 174 1328Q200 1338 225 1338Q255 1338 280 1326Q306 1314 322 1290Q338 1267 338 1232Q338 1192 320 1168Q302 1143 276 1132Q250 1121 225 1121Q195 1121 168 1135Q142 1149 126 1176Q109 1204 109 1245Q109 1299 138 1348Q167 1398 219 1436Q271 1474 338 1496Q406 1518 482 1518Q566 1518 642 1496Q717 1475 776 1433Q834 1391 868 1328Q902 1265 902 1182Q902 1107 882 1040Q863 973 808 921Q752 869 646 840Q539 810 366 810Z"]},B={s:1},seg=(t,a,b)=>ease(cl((t-a)/(b-a),0,1));for(const c in GL)GL[c][1]=new Path2D(GL[c][1]);
+const bg=document.createElement('canvas'),pad=document.createElement('canvas'),q=pad.getContext('2d');let T=0,last=0;
+function paintBg(){const c=bg.getContext('2d'),w=bg.width,h=bg.height;c.fillStyle='#1D3F9C';c.fillRect(0,0,w,h);c.lineCap='round';
+  for(let i=0;i<260;i++){const x=rnd(i)*w,y=rnd(i+400)*h,l=(.1+rnd(i+90)*.25)*w,a=-.25+rnd(i+7)*.35;c.strokeStyle=['#2A52B8','#17348A','#2147A8'][i%3];c.globalAlpha=.16;c.lineWidth=(6+rnd(i+55)*46)*w/1600+4;c.beginPath();c.moveTo(x,y);c.quadraticCurveTo(x+l*.5,y+Math.sin(a)*l*.5-20,x+l*Math.cos(a),y+l*Math.sin(a));c.stroke()}
+  c.globalAlpha=1}
 
-  // Sobre mí: las palabras se "encienden" a medida que bajás
-  (function(){
-    var el=document.getElementById('aboutText');
-    el.innerHTML=el.textContent.trim().split(/\s+/).map(function(w){return '<span class="w">'+w+'</span>';}).join(' ');
-    var ws=el.querySelectorAll('.w');
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches){ ws.forEach(function(w){w.classList.add('on');}); return; }
-    function update(){
-      var r=el.getBoundingClientRect(), h=window.innerHeight;
-      var p=Math.max(0,Math.min(1,(h*0.85 - r.top)/(r.height + h*0.35)));
-      var n=Math.round(p*ws.length);
-      ws.forEach(function(w,i){ w.classList.toggle('on', i<n); });
-    }
-    window.addEventListener('scroll',update,{passive:true}); window.addEventListener('resize',update); update();
-  })();
+/* personaje: Open Doodles, de Pablo Stanley (licencia CC0) */
+const FIG=[{mano:[118,172],trazos:[["M367.188 255.425l25.561 65.322c3.151 8.052 1.34 17.806 1.621 26.346.57 17.387 1.38 34.674 9.94 50.17 7.99 14.468 17.824 28.064 27.878 41.162 13.646-19.378 34.798-34.53 55.142-45.967 14.016-7.88 29.332-14.883 45.4-17.153 4.994-.706 10.504-1.184 15.458.12-.67-7.662-.794-15.443-.216-23.112.906-12.018 4.045-20.178 13.17-28.203 4.64-4.081 9.64-7.76 14.732-11.254 1.817-1.247 7.17-3.458 8.264-5.401.962-1.707.092-6.624.22-8.643.451-7.074 1.546-14.166 3.62-20.954 3.92-12.833 10.868-24.686 15.21-37.433l-19.398-2.771c-4.378-.626-7.276-2.47-10.083.733-9.722 11.088-18.016 23.859-26.902 35.626-5.859 7.759-11.56 15.556-18.195 22.689-10.602 11.398-29.682 29.853-45.325 15.49-8.033-7.374-9.253-20.04-9.413-30.263-.217-13.917 1.904-27.837 4.316-41.504-23.663-2.254-48.045 1.617-71.25 6-13.34 2.52-26.646 5.438-39.75 9", 0, 0], ["M419.775 125.944c-17.42 0-24.979 23.049-3.982 22.832 16.38-.17 25.02-22.832 3.982-22.832zm-6.668 27.239c-26.147 0-16.557-31.485 6.767-31.568 28.778-.101 16.062 31.564-6.767 31.568zm284.521 405.16c-10.606 2.195-21.26 4.474-31.58 7.796-6.332 2.038-13.512 7.874-16.937-.663-1.419-3.535-1.993-7.281-3.708-10.712-1.974-3.951-4.568-7.574-7.316-11.017-6.258-7.837-12.803-16.08-19.92-23.117-13.817-13.662-26.774-28.73-43.548-38.622-4.31-2.541-7.89-6.614-12.044-9.543-4.465-3.147-8.946-6.266-13.525-9.246a624.446 624.446 0 00-28.625-17.526c4.878-5.914 11.61-9.897 17.856-14.178 6.682-4.581 13.254-9.37 19.848-14.07 2.89-2.06 4.294-2.59 7.517-.82 2.966 1.629 5.87 3.672 8.703 5.526 6.95 4.547 13.127 9.903 18.66 16.094 11.918 13.335 25.863 24.1 39.132 35.998 13.464 12.073 26.88 24.762 38.318 38.805 6.13 7.524 12.165 15.373 17.48 23.498 2.807 4.293 5.19 8.822 7.638 13.322.952 1.75 6.008 7.656 2.051 8.475zm-183.526-124.24c-.324.777-1.05 1.46-1.889.889-.226-.155.416-3.82.451-4.26.254-3.157.303-6.33.255-9.495-.09-5.972-.6-11.926-.986-17.885-.779-12.07-.908-24.188-2.31-36.212 2.994 1.482 7.08 3.634 9.17 6.357 1.715 2.235 1.458 4.189 1.487 6.932.091 8.285 1.386 16.528 1.983 24.784.241 3.334.387 6.662 1.26 9.9.735 2.739 2.402 5.78 1.672 8.682-1.248 4.952-7.58 7.275-11.093 10.308zm16.451-51.792c3.63 2.48 7.784 3.92 8.531 8.738.722 4.666-.27 8.944 1.34 13.527.955 2.718 3 6.044 1.33 8.7-1.743 2.77-6.116 4.184-8.657 6.114-.503-6.045-.078-12.122-.519-18.17-.46-6.323-2.025-12.55-2.025-18.91zm18.047 13.906l9.486 7.613c-3.163 1.722-6.324 3.445-9.486 5.168v-12.781zm-46.884 48.545c-2.332 1.889-6.332-.334-8.33-1.708-3.115-2.141-3.663-4.06-3.366-7.767.735-9.18-.948-18.037-2.46-27.096-3.393-20.33-6.152-40.81-7.795-61.36 5.904 2.837 13.7 6.017 17.392 11.753 2.385 3.704 1.686 8.44 1.572 12.652-.155 5.745-.636 11.48-.624 17.23.024 11.308 1.291 22.61 1.61 33.915.133 4.742.117 9.608 2.385 13.91.511.969 3.151 3.84 3.223 4.634.134 1.479-2.512 2.935-3.607 3.837zm-28.719-13.895c-7.51-3.907-8.452-13.948-10.225-21.291-2.47-10.236-4.845-20.686-6.276-31.124-1.408-10.263-1.149-20.665-2.75-30.912-.353-2.25-2.592-7.246-1.65-9.48 1.192-2.824 5.645-2.751 8.153-3.18 2.296-.394 6.604-2.846 8.086-.777 1.232 1.72.044 5.648-.247 7.492-1.348 8.595 0 17.264.98 25.862 2.507 21.975 4.551 43.954 8.285 65.773-1.45-.79-2.89-1.601-4.356-2.363zm-12.81 22.358c-.22-3.907-.437-7.814-.656-11.72l6.846 2.578c-1.796 3.209-3.4 6.645-6.19 9.142zm-7.974 9.729c-2.129 2.214-4.015 5.118-6.955 6.339v-31.5c2.494.37 5.297-.29 6.318 2.445.78 2.09-.267 5.336.034 7.627.495 3.777 3.736 11.832.603 15.089zm-14.636-46.333c-2.187-17.605-2.827-35.362-5.679-52.89-.645-3.968-1.383-7.817-2.352-11.717-.614-2.465-1.889-5.467-.3-7.782 2.445-3.566 9.307-3.463 13.053-4.348-.45 27.604.844 55.754 10.5 81.91-3.184-.366-14.684-.837-15.222-5.173zm-1.23 60.38c-4.088 2.96-7.788 7.249-12.808 8.629-.313-12.522-.498-25.052-.983-37.568-.113-2.912-.19-5.851-.487-8.752-.126-1.235-.955-3.777-.359-5.017 1.526-3.176 7.123-1.01 9.436.428 3.188 1.98 2.832 5.246 2.782 8.744-.062 4.462.008 8.75.337 13.216.291 3.958.66 7.79 1.357 11.69.233 1.308 2.097 7.636.724 8.63zm-19.619 13.574c-4.958 2.717-6.789-2.468-9.06-5.883-1.56-2.344-4.05-4.57-4.679-7.412-.633-2.86.783-5.753 1.023-8.576.578-6.783-1.62-13.78-2.475-20.465-.97-7.594-1.325-15.297-1.325-22.95 3.746 1.702 10.451 1.77 11.798 6.384.6 2.048-.202 4.69-.325 6.78-.208 3.52-.09 7.074-.134 10.6-.172 13.979.398 27.627 8.167 39.772-.988.597-1.985 1.18-2.99 1.75zm-15.903 8.502c-8.389 3.552-16.456 8.08-25.312 10.418a477.202 477.202 0 01-26.87 6.27c-18.794 3.81-38.1 6.04-57.294 5.428-9.395-.301-18.639-1.537-27.92-2.958-9.4-1.44-17.537-4.823-26.432-7.936-17.29-6.051-35.014-9.974-51.407-18.423-3.956-2.04-7.805-4.27-11.734-6.357-2.087-1.108-4.65-1.584-4.765-4.224-.117-2.735 2.836-7.756 4.007-10.207 1.814-3.795 4.614-6.811 7.454-9.872 4.817-5.19 9.34-12.906 15.182-16.906 3.222-2.206 4.546-.858 7.374 1.108 3.723 2.589 8.167 4.432 12.335 6.199 17.146 7.27 36.635 11.674 55.08 13.826 18.16 2.118 36.114 4.178 54.195-.142 10.234-2.445 19.838-6.557 29.51-10.611 3.198-1.34 6.793-4.286 9.716-1.984 3.13 2.465 4.993 7.553 7.55 10.672 6.12 7.466 13.715 13.275 19.835 20.722 1.485 1.809 13.8 13.155 9.496 14.977zM160.4 463.35c-2.714 4.002-5.158 8.33-5.933 13.17-5.213-4.181-8.77-5.597-4.578-12.204 3.918-6.176 7.401-12.47 10.97-18.864 1.457-2.612 3.62-5.675 3.147-8.842-.539-3.608-3.754-5.228-6.88-3.6-2.222 1.156-3.894 4.212-5.359 6.17-2.64 3.53-4.94 7.28-7.184 11.07-1.666 2.816-3.243 7.376-5.57 9.535-1.568 1.453-3.548 1.53-3.964-1.312-.37-2.527 3.381-6.983 4.5-8.993 1.822-3.277 3.828-6.476 5.26-9.953 1.484-3.603 2.455-15.536-4.7-9.604-2.47 2.047-4.55 6-6.41 8.593a156.892 156.892 0 00-8.024 12.338c-4.369-2.92-8.527-7.532-13.799-8.788-5.01-1.194-9.51 3.353-13.788 5.449-6.659 3.263-12.946 7.22-19.287 11.048-5.659 3.415-11.678 6.089-17.229 9.702-9.656 6.286-21.416 14.568-33.544 10.833-4.805-1.48-10.11-4.524-12.722-8.978-3.528-6.018-2.627-14.038-4.897-20.554 6.43 3.557 13.205-.55 18.875-3.613 6.354-3.434 12.945-6.37 19.613-9.14 13.783-5.724 28.075-10.723 41.64-16.898 26.507-12.068 48.853-31.527 75.451-43.324 6.256 18.14 16.592 34.85 30.287 48.318-13.077 11.702-25.975 23.84-35.875 38.44zm209.391-72.266c-3.549-1.676-7.868-2.027-5.406-6.657 1.75-3.287 5.551-5.575 7.953-8.371l2.961 17.868c-1.833-.951-3.64-1.957-5.508-2.84zm20.091 9.844c-.452-8.906-1.567-18.088-4.85-26.43-.963-2.446-2.613-5.328-1.236-7.872 1.407-2.6 5.547-4.022 8.102-5.108 1.947 15.175 2.885 30.615 7.4 45.323-3.33-.914-9.184-1.36-9.416-5.913zm2.762 61.066l.051.806c-3.417-1.687-7.238-4.296-9.016-7.8-1.864-3.675-.868-7.9-.844-11.83.026-4.535-.747-8.923-1.586-13.36-.948-5.005-.357-9.697-.037-14.73 2.744 1.855 6.867 3.163 8.675 6.118 1.892 3.092.804 7.122.43 10.48-1.112 9.985-.286 20.613 2.327 30.316zm31.975-46.176c-6.596-.925-10.106-2.26-11.266-9.114-1.425-8.416-2.926-16.784-4.078-25.244-1.07-7.857-4.754-16.003-5.12-23.84-.26-5.515 9.005-7.48 13.201-9.532 2.242 22.592 3.357 45.333 7.263 67.73zm-67.37-36.595c-.733 1.682-1.343 3.415-2.009 5.124-4.657-6.912-9.247-13.677-14.67-20.021-5.023-5.878-9.21-11.88-11.784-19.218-2.79-7.953-5.349-16.395-6.19-24.808-.85-8.482-.07-17.183.125-25.687.114-4.941 2.881-17.416-.994-21.442-1.423-1.48-3.672-.978-5.282-2.347-2.206-1.875-2.919-5.718-3.83-8.295-5.744-16.237-10.806-32.966-19.265-48.061 11.281-4.828 24.047-7.254 35.932-10.207 12.48-3.101 25.443-5.016 38.253-6.082a205.86 205.86 0 0118.586-.686c5.036.038 10.074-.804 8.368 5.61-2.579 9.694-4.447 19.624-4.325 29.7.177 14.715 3.944 34.244 18.937 40.95 23.354 10.444 41.774-14.652 53.732-30.562 8.358-11.121 16.418-22.118 23.633-34.055 2.36-3.902 4.375-9.918 8.87-11.865 5.577-2.415 13.622-.741 19.515-.741-.447 7.107-.9 13.058-3.98 19.596a137.987 137.987 0 00-7.44 19.423c-1.922 6.418-2.794 12.41-3.59 18.966-.71 5.825-6.674 3.767-10.938 5.437-10.003 3.918-15.393 15.783-19.35 24.934-2.528 5.847-5.139 11.833-6.217 18.153-1.29 7.56-.36 15.255-.07 22.857-1.726.367-3.618-1.028-5.245-1.413-2.48-.586-5.189-.604-7.717-.44-5.57.366-11.218 1.36-16.653 2.6-11.752 2.683-22.864 7.52-33.507 13.1-17.25 9.045-34.847 21.003-42.895 39.48zM299.404 262.9c-17.64 6.07-35.547 11.73-53.946 15.018-9.049 1.616-18.103 1.27-27.245 1-4.2-.125-7.85-.818-11.922-1.682-3.099-.658-8.268-2.263-11.145-.413-1.676-5.52-10.53-5.622-15.07-6.511-3.695-.723-6.947-2.586-10.576-3.461-1.362-.328-2.689-.272-3.894-.96-1.157-.66-1.81-2.16-3.014-2.744-1.73-.84-3.83-.896-5.106-2.092-2.956-2.771-6.263-5.238-9.19-8.054-2.956-2.841-4.358-6.513-6.374-10.037-2.356-4.122-6.015-8.178-7.752-12.565a154.54 154.54 0 012.275 1.592c-.413-5.16-1.828-9.697-1.469-15.045.178-2.64-.09-4.331-.424-6.827-.255-1.906-.007-3.475.021-5.61.076-5.698 1.958-10.915 2.853-16.48.298-1.847.455-3.83.536-5.66.073-1.67-.967-3.894-.77-5.695a8.493 8.493 0 012.111 1.516c-1.754-4.29 3.877-9.39 4.501-13.484.94-6.16-4.925-7.721-9.883-6.984-6.673.992-12.837 4.935-18.81 7.82-8.178 3.952-16.312 7.922-24.326 12.2-9.4 5.02-17.609 11.677-26.863 16.8-1.172.649-5.487 3.45-6.269 1.114-.694-2.072 4.127-5.823 5.298-6.901 6.014-5.538 12.76-10.445 19.507-15.05 4.661-3.182 9.545-6.027 14.317-9.037 5.127-3.234 12.313-6.882 14.325-13.061 1.656-5.084-.267-9.704-5.999-8.244-7.418 1.89-14.847 7.088-21.657 10.54-6.803 3.452-13.71 6.713-20.47 10.244-1.509.787-7.298 4.859-6.323 1.606.788-2.631 5.34-5.805 7.302-7.603 2.907-2.665 5.97-5.156 9.124-7.523 6.666-5.003 13.75-9.433 20.942-13.63 4.412-2.574 9.162-5.29 9.396-11.015.4-9.821-8.518-4.61-13.663-2.661-6.883 2.604-14.015 4.479-20.915 7.04-6.29 2.334-12.644 4.869-19.352 5.722-3.432.437-8.538.568-7.712-4.225.887-5.136 8.222-8.663 12.23-10.954 6.856-3.921 13.883-5.414 21.498-7.123 8.291-1.861 16.468-3.864 24.853-5.306 16.99-2.923 33.343-3.956 50.507-2.395 7.867.715 15.862-.051 23.642.669 5.173.478 9.055 3.698 11.867 7.864 6.851 10.154 9.728 23.999 8.627 35.997-1.597 17.382-9.18 32.032-15.663 47.859-4.93 12.039-8.61 28.767 4.613 36.966 6.244 3.872 13.294 3.602 20.287 2.584 9.435-1.374 18.73-3.56 27.948-5.957 18.218-4.74 36.257-10.063 54.243-15.61.792 3.135 17.97 44.73 12.98 46.448zm97.83-27.405c.666-9.316.998-18.504 2.637-27.72.534-3 .773-6.331 3.388-8.315 2.584-1.961 6.421-2.024 9.362-3.234 7.808-3.214 14.19-10.6 20.092-16.418 6.094-6.008 10.054-12.853 12.927-20.88 2.3-6.42 5.945-16.558 1.69-22.872-3.315-4.915-8.716-6.641-7.016-13.721 1.454-6.052 7.473-9.46 12.7-5.387 3.267 2.544 6.938 8.723 6.938.323 13.93 3.084 28.325-1.79 40.496-8.4 2.38-1.293 5.296-3.345 7.715-1.308 1.598 1.346 2.118 3.997 3.87 5.49 1.828 1.562 4.7 2.429 5.264 5.04.436 2.014-.834 5.15-1.378 7.01-1.385 4.743-3.252 9.59-7.045 12.908-1.642 1.436-7.278 6.293-9.39 4.238-2.44-2.373 2.854-10.068-3.873-5.662-2.407 1.577-3.153 1.653-4.179 4.533-1.205 3.383-1.754 6.974-2.232 10.516-2.615-.855-6.768-3.638-9.44-1.615-2.532 1.917-1.196 5.928.887 7.595 2.138 1.71 6.495 2.03 8.995.93 3.997-1.758 4.016-6.254 4.87-9.947 2.258 1.637 3.77 4.54 7.014 3.984-9.862 11.693-22.848 19.79-38.272 19.817-6.974.012-9.608 2.693-10.999 9.492-1.42 6.945-1.38 14.517-1.39 21.562-.008 5.749.201 11.632 1.957 17.156 1.163 3.66 3.432 7.228 4.867 1.24.772-3.213.224-6.904.192-10.193-.018-2.068-.714-5.844.64-7.546 1.502-1.892 4.99-.85 7.082-.87 4.392-.041 8.595-1.681 12.99-1.681-6.494 9.566-13.85 18.51-20.067 28.269-6.356 9.979-14.082 19.352-23.445 26.678-7.822 6.12-18.712 9.279-27.592 3.318-7.618-5.113-10.885-15.521-10.255-24.33zM518.25 147.81c2.836 4.046-6.315 12.01-9.825 11.95.896-1.441 8.051-14.481 9.825-11.95zm6.233 55.388c1.041-2.991 6.925-2.744 9.367-2.824 5.325-.175 10.66-.188 15.99-.352 14.571-.446 29.133-1.498 43.718-1.265 15.098.24 30.21-1.195 45.281-.67 14.32.498 28.585 1.83 42.661 4.527 25.79 4.942 52.598 11.988 73.211 29.304 18.515 15.553 32.311 38.06 29.392 62.938-1.8 15.34-2.455 31.452-8.266 45.954-4.939 12.325-15.306 19.962-26.013 27.06-.14-2.953 7.728-22.074-.67-19.15-2.709.943-4.28 4.672-5.757 6.908-2.59 3.922-5.365 7.762-8.174 11.532-5.097 6.844-10.949 13.316-18.468 17.546-2.912 1.639-12.177 6.46-13.824 1.172-1.364-4.381 7.482-13.253 9.565-16.606 1.846-2.973 3.324-5.844 2.63-9.383-.268-1.363-1.09-2.616-1.397-3.98-.248-1.104.04-2.794-.459-3.802-3.34-6.744-6.9 4.937-7.956 7.045-3.654 7.297-12.163 12.047-18.783 16.23-8.234 5.205-16.38 10.843-25.94 13.303 5.982-10.244 12.097-20.422 17.53-30.975 5.058-9.826 8.256-21.195 14.166-30.312.998-1.54 1.676-3.208 2.467-5.053.493-1.15 1.234-5.064 1.886-5.75.37-.39 2.438-.538 3.25-1.327 1-.97 1.56-2.507 2.068-3.77.603-1.5 2.914-6.721 2.307-8.42-.127-.354-1.779-.2-2.065-.855-.336-.768-.092-1.328-.127-2.111-.079-1.806 1.064-3.17-.286-4.897 6.826 0 .465-18.356-.702-21.693-1.297-3.71-3.47-6.373-4.472-9.991-1.22-4.414-4.615-8.283-7.645-11.616-3.03-3.335-6.194-7.312-9.605-10.214-3.533-3.006-8.303-4.707-12.317-6.983-1.79-1.015-3.705-2.363-5.76-2.775-.667.198-1.33.405-1.993.619a7.748 7.748 0 01-2.054-1.557c-3.838-1.995-7.598-2.714-11.918-3.236-21.349-2.58-44.232-3.045-65.665-1.234-11.136.94-22.457 2.012-33.425 4.196-11.358 2.262-22.533 5.15-34.016 6.814 2.593-11.94 8.27-22.871 12.268-34.347zm61.79-146.471c1.97-.262 1.142 2.423.506 3.23-.828-.95-.997-2.027-.507-3.23zm276.602 567.822c-1.613-7.77-7.146-15.782-13.524-20.427-7.87-5.733-16.757-5.798-26.004-5.331-10.598.536-20.89 2.386-31.328 4.16-10.607 1.805-21.045 3.357-31.339 6.585-4.124 1.293-8.315 2.382-12.382 3.84-3.033 1.088-6.539 3.174-8.057-.787-2.76-7.197 7.857-10.325 12.084-13.361 2.302-1.654 5.361-4.044 2.473-6.605-3.414-3.026-9.2-.115-12.682 1.138-3.213 1.157-6.473 1.558-5.656-3.575.543-3.41 4.968-5.62 7.444-7.61 3.046-2.45 13.74-9.663 6.88-13.32-7.304-3.892-11.404 5.819-17.643 6.319-5.492.44-5.457-13.067-6.993-16.766-3.878-9.343-13.588.88-17.95-4.754-1.799-2.323-1.178-6.504-1.85-9.227-1.106-4.484-3.67-8.884-5.742-12.993a198.33 198.33 0 00-15.81-26.104c-5.92-8.27-12.479-15.381-19.943-22.258-7.486-6.897-14.01-14.734-21.373-21.756-14.655-13.977-31.545-25.48-46.562-39.114-3.466-3.148-6.77-6.43-10.818-8.845-3.716-2.216-9.86-3.411-12.82-6.564-1.926-2.05-1.609-4.931-2.544-7.453-1.582-4.273-5.384-7.166-8.639-10.153-15.134-13.885-30.968-27.68-48.739-38.121-8.619-5.065-17.35-11.37-26.598-15.182-2.988-1.233-7.028-1.743-9.487-4-2.577-2.366-3.063-6.501-4.038-9.7-6.047-19.835 6.41-40.377 21.531-52.702 2.69-2.192 6.567-4.001 8.296-7.07 1.894-3.362 1.984-7.675 4.005-11.093 3.743-6.331 13.927-5.458 20.357-6.896 38.826-8.686 84.904-12.05 122.961 1.807 15.992 5.822 29.728 15.622 35.845 31.943 2.761 7.366 4.214 15.355 3.984 23.228-.255 8.772-3.466 16.91-6.403 25.08-3.53 9.824-7.482 19.503-12.057 28.89-4.128 8.473-9.36 16.1-13.919 24.299-2.83 5.093-7.32 14.484-.843 18.699 5.166 3.36 13.367 1.396 18.463-1.062 7.622-3.677 13.258-10.277 19.93-15.303.028 4.98-4.4 9.44-2.383 14.478 2.004 5.005 7.443 4.356 11.74 3.135 4.907-1.395 9.994-3.561 14.484-5.968 5.674-3.041 9.755-7.704 14.575-11.84 8.468-7.265 19.72-9.7 28.79-15.998 9.373-6.511 15.85-16.367 19.801-26.941 4.576-12.247 6.447-25.38 8.024-38.293 1.56-12.776 2.323-25.37-1.908-37.742-8.046-23.532-24.373-42.088-46.317-53.727-46.305-24.561-98.61-23.556-149.467-22.208-13.938.37-27.889.557-41.807 1.47-6.398.42-12.81.942-19.165 1.804-1.938.263-6.276 1.745-8.003.157-1.332-1.224-.55-3.8-1.759-5.277-2.874-3.512-9.286-2.61-13.114-2.141-4.835.589-10.53.693-14.877 3.049-4.179 2.265-5.633 7.01-10.812 7.08-5.759.079-11.777-1.29-17.579-1.51-4.564-.173-8.615-1.745-4.243-6.744 3.333-3.812 8.916-3.79 13.448-4.652 8.38-1.595 27.427-15.606 33.703-5.891 1.723 2.666 1.6 3.633 4.911 4.799 3.061 1.079 6.536 1.603 9.743 2.129 5.967.978 12.906 1.765 18.744-.317 9.074-3.237 10.95-13.431 13.068-21.68 9.691 5.148 24.325 7.539 33.894.809 8.041-5.656 10.933-17.513 10.586-26.82-.103-2.768-.47-5.607-1.455-8.212-.913-2.415-3.375-4.926-3.284-7.612.08-2.34 2.287-4.371 3.3-6.332 1.503-2.91 2.225-6.366 2.523-9.61 1.09-11.91-7.809-18.554-17.059-24.033 5.433-6.468 11.508-12.923 11.034-21.984-.44-8.455-7.123-14.34-14.014-18.305-6.163-3.547-12.38-4.92-19.295-5.78-3.013-.375-4.165-.066-3.684-3.174.381-2.468 2.155-4.661 2.702-7.104C563.417 7.185 549.35 1.767 537.965.527c-18.746-2.042-36.127 1.775-51.354 12.837-11.127-23.43-48.23-11.87-58.57 6.288-1.358 2.38-2.359 4.968-2.827 7.674-.312 1.81.668 6.08-.236 7.457-1.762 2.683-8.784.143-11.259.27-4.534.234-9.39 2.584-13.052 5.148-15.473 10.836-14.69 33.1-10.975 49.456-9.946 1.349-19.998 9.576-20.199 20.153-.102 5.308 1.822 11.296 4.927 15.587 3.178 4.394 8.976 7.33 9.571 13.172.625 6.146-.672 9.75 4.466 14.385 3.766 3.398 8.748 6.143 13.506 7.864 11.137 4.028 23.81 2.6 34.63-1.745-5.5 8.68-14.299 16.419-22.87 21.99-3.844 2.5-8.363 5.713-12.695 7.268-4.7 1.688-10.52-1.257-15.38-1.664-21.836-1.827-44.32 2.146-65.334 7.572-22.742 5.872-45.224 12.323-67.796 18.847-11.175 3.23-22.332 6.642-33.622 9.45-8.477 2.11-17.92 3.965-26.68 2.47-7.468-1.274-11.13-6.31-8.725-13.866 3.17-9.953 9.355-19.235 13.188-29.011 7.09-18.083 10.603-38.858 4.403-57.685-2.51-7.624-6.084-16.475-12.92-21.223-3.614-2.51-8.137-3.99-12.058-5.973-4.982-2.52-10.336-4.344-15.725-5.78-21.65-5.764-44.493-3.07-66.116 1.372-19.53 4.012-49.873 9.7-58.596 30.629-2.983 7.156-4.067 19.253 3.35 24.245 6.382 4.295 16.018 1.516 22.226-1.727-6.05 6.959-13.563 13.593-16.482 22.626-1.027 3.18-1.818 7.569.257 10.517 3.016 4.284 8.144 1.765 12.195.76-4.752 6.129-11.595 15.9-6.744 23.734 5.367 8.666 16.186 2.857 22.865-.762 9.91-5.37 20.244-9.896 30.173-15.233 5.32-2.858 10.535-5.891 15.174-9.781 3.841-3.221 7.1-6.64 12.4-7.03-6.918 13.06-13.737 26.642-13.61 41.785.117 14.1 5.653 30.864 13.133 42.806 7.827 12.495 20.463 20.187 33.798 25.713 14.521 6.018 29.333 10.08 45.106 10.734 30.746 1.273 63.891-5.888 90.424-21.608 1.985-1.176 2.056-1.587 3.914-.225 2.381 1.744 4.292 8.027 5.781 10.664 4.365 7.734 3.075 14.236 2.25 22.714-1.464 15.058 1.827 30.272 6.46 44.527 4.626 14.245 12.317 25.52 21.947 36.85 4.321 5.083 8.814 9.096 14.651 12.357 6.347 3.547 11.758 6.637 14.221 13.856 2.052 6.018 1.72 11.16-1.134 16.826-.738 1.465-2.154 5.946-3.506 6.967-1.288.974-1.629.103-2.823.42-2.179.578-2.8.9-4.562 2.572-4.71 4.47-11.68 5.653-17.782 7.477-8.393 2.51-17.032 4.948-25.822 5.392-15.14.766-32.44.678-47.016-3.684-14.68-4.394-29.894-6.922-44.018-13.06-6.422-2.791-9.382-4.22-10.745-11.208-.724-3.708-1.76-3.998-4.868-5.064-3.568-1.226-4.997-2.912-7.1-6.156-3.763-5.802-7.346-11.693-10.843-17.657-4.38-7.47-9.863-14.326-13.985-21.924-2.464-4.54-4.335-12.522-10.752-12.7-3.809-.105-7.958 2.665-11.38 4.074-4.172 1.718-8.378 3.352-12.54 5.092-16.026 6.7-30.336 16.764-44.98 25.992-15.983 10.07-34.262 17.19-51.184 25.674a176.06 176.06 0 00-22.653 13.597c-4.667 3.292-13.778 6.885-13.096 13.425-2.309-1.261-5.198-3.462-7.407-.841-1.824 2.163-.573 6.14-.114 8.602 1.51 8.096 3.304 16.345 8.238 23.132 7.815 10.75 22.71 19.567 36.283 17.63 16.592-2.365 29.9-14.167 44.157-21.92 5.208-2.832 10.436-5.47 15.37-8.757 2.906-1.937 8.026-6.115 11.845-5.612 5.826.767.955 7.66-.64 10.347-1.69 2.846-3.1 5.845-4.609 8.792-1.69 3.3-4.502 6.987-5.47 10.564-.614 2.264-.315 5.698 2.503 6.264 2.866.577 5.32-3.134 6.773-4.973 2.396-3.032 4.391-6.35 6.448-9.614 1.365-2.167 3.05-6.298 5.355-7.653 5.971-3.51-.559 7.743-1.63 9.279-1.346 1.929-3.296 4.257-3.62 6.638-.48 3.504 2.374 6.886 6.042 6.047 2.826-.646 4.732-3.59 6.322-5.76 1.022-1.392 4.076-6.828 6.056-6.88 1.224-.031 4.314 4.222 5.268 5.144 2.774 2.68 6.062 4.51 9.511 6.18 15.97 7.738 30.49 17.648 47.147 24.078 15.915 6.144 32.51 10.985 49.073 14.977 8.736 2.105 16.902 4.4 25.91 5.142 9.115.749 18.1.374 27.225.186 18.621-.386 36.17-4.25 54.06-9.18 31.771-8.755 61.622-23.124 86.213-45.374 6.356-5.75 12.11-12.064 17.55-18.677 2.362-2.872 4.837-5.717 6.837-8.856 1.337-2.1 2.552-5.696 4.906-6.895 3.627-1.848 11.988 4 15.26 5.622 3.581 1.776 7.247 4.096 11.15 5.023 1.467.348 2.895.378 4.332.877 1.434.499 3.126 2.074 4.762 1.722 6.091-1.313-3.894-13.044 5.041-7.102 14.272 9.49 27.615 20.839 41.068 31.446 3.367 2.655 6.82 4.989 10.42 7.316 3.37 2.179 5.952 5.147 9.177 7.505a225.367 225.367 0 0120.143 16.614c6.364 5.888 12.466 12.117 19.19 17.599 6.591 5.374 11.727 11.579 17.275 17.983 5.413 6.248 9.453 13.432 13.295 20.71-3.213-1.12-5.909-3.031-7.675 1.157-1.139 2.695-.166 6.392.568 9.074 2.356 8.599 7.301 16.317 10.273 24.707 3.384 9.558 8.384 18.733 11.201 28.458 2.492 8.604 1.905 18.129 5.47 26.467 2.925 6.846 13.583 5.26 19.738 5.873 9.84.978 19.564 2.085 29.458 2.392 20.584.637 41.434 2.196 62.017 1.402 18.721-.723 37.4-1.872 56.06-3.482 5.106-.441 16.471-1.464 17.646-8.17.76-4.33-3.09-3.68-6.009-3.41-4.156.386-8.358.324-12.529.395-19.98.342-39.6.616-59.543-.905-20.395-1.555-40.776-1.941-61.184-2.7-9.198-.341-18.134-.504-27.305-.087-2.738.124-6.102.453-7.634-2.2-1.538-2.663-1.324-8.998-2.019-11.997-2.422-10.432-7.739-19.673-11.315-29.696-3.606-10.112-7.198-20.187-11.803-29.901 14.76-2.593 29.497-5.513 44.05-9.098 5.922-1.46 12.174-2.436 17.923-4.42 6.355-2.192 6.497-.994 7.708 5.014 1.055 5.235 2.257 8.96-2.528 12.447-4.969 3.62-11.052 5.79-15.53 10.089-4.09 3.926-3.267 9.55 3.301 8.738 6.498-.803 13.947-5.7 19.833-8.43.822 3.56 1.59 6.098-.714 9.173-2.44 3.256-6.158 5.335-8.91 8.288-2.033 2.179-4.166 5.375-.826 7.487 3.435 2.172 6.865-.666 9.434-2.63 1.945-1.486 5.151-4.77 7.74-2.927 2.693 1.917 1.267 6.776 2.858 9.392 2.688 4.419 4.546 1.149 7.165-.72 4.214-3.006 12.808-2.17 17.828-2.586 6.024-.5 11.901-1.61 17.886-2.348 7.131-.88 14.315-.923 21.438-1.94 10.928-1.56 22.926-6.008 33.892-3.217 17.097 4.352 25.386 22.699 22.673 39.235-.534 3.259-3.168 10.45-.132 13.243 2.85 2.622 4.898-2.084 5.933-4.336 5.418-11.794 3.908-25.353 1.356-37.653z", 79.0, 47.0], ["M664.398 153.623c23.489-2.386 47.806 2.912 70.466 8.696 20.344 5.192 40.124 13.733 53.88 30.176 2.163 2.586 4.575 8.258 7.504 9.92 4.49 2.553 4.009-3.72 2.886-6.267-3.627-8.226-11.738-16.887-18.324-22.813-15.691-14.117-36.627-20.663-56.937-24.702-12.34-2.454-25.03-3.831-37.618-3.851a83.857 83.857 0 00-18.657 2.074c-1.948.442-4.78.845-5.801 2.868-1.147 2.273-.124 4.175 2.6 3.899M112.679 296.664c6.338 6.61 14.834 11.256 23.84 12.916 4.697.865 11.954 2.17 16.282-.536 2.188-1.367 3.344-4.038 1.938-6.506-1.671-2.933-6.048-2.823-8.916-3.227-10.6-1.489-19.304-4.387-27.388-11.643-7.42-6.659-12.451-15.165-16.023-24.407-1.663-4.306-2.392-8.687-3.5-13.136-.627-2.518-2.276-8.402-4.995-4.124-4.254 6.694 1.22 20.284 3.656 26.757 3.37 8.966 8.477 16.991 15.106 23.906M366.992 54.546c6.033-6.208 9.02-14.435 15.903-20.074 1.284-1.05 6.213-3.258 6.156-5.166-.075-2.51-2.985-2.076-4.496-1.586-7.435 2.41-21.53 18.886-17.563 26.826M480.896 144.433c2.468-1.995 8.438-7.115 8.03-10.692-.38-3.354-3.142-2.509-5.305-1.16-.931.581-3.061 3.021-4.455 2.382-1.42-.649-.338-.423-.888-1.634-.765-1.688.486-6.3-2.78-4.979-1.94.786-2.906 5.38-3.04 7.146-.337 4.426 2.72 13.562 8.438 8.937M461.314 159.75c.42 2.575 4.018 7.513 7.067 4.874 2.437-2.108-.427-4.524-1.494-6.557-.691-1.318-1.622-6.013-3.563-5.935-3.032.121-2.316 5.743-2.01 7.618M450.438 129.358c.758-2.518-2.038-12.27-5.727-9.313-3.012 2.416.637 4.944 2.022 6.596.675.806 2.852 5.557 3.705 2.717", 79.0, 47.0]]}];
+FIG.forEach(f=>f.trazos.forEach(t=>t[0]=new Path2D(t[0])));
+const lp=(a,b,t)=>[mix(a[0],b[0],t),mix(a[1],b[1],t)],MG=90,sprites={};
+/* cada figura se dibuja una vez y después se ondula entera, como un títere de papel */
+function sprite(n,z){const key=n+'@'+z.toFixed(3);if(sprites[key])return sprites[key];for(const o in sprites)if(o[0]==n&&Object.keys(sprites).length>5)delete sprites[o];
+  const e=document.createElement('canvas'),c=e.getContext('2d'),f=FIG[n];e.width=Math.ceil((1024+MG*2)*z);e.height=Math.ceil((768+MG*2)*z);c.scale(z,z);c.translate(MG,MG);if(f.espejo){c.translate(1024,0);c.scale(-1,1)}c.fillStyle='#fff';
+  for(const[p,x,y]of f.trazos){c.save();c.translate(x,y);c.fill(p,'evenodd');c.restore()}return sprites[key]=e}
+function dancer(d,t,dt,g2=g,f=B.s*FZ,q2=sc){
+  const z=f*q2,im=sprite(d.n,z),W=im.width,H=im.height,w=t/300+d.n*2.1,on=rm.matches?0:1,calm=1-.45*d.wr,st=Math.max(2,Math.round(z*4));
+  const dx=y=>on*calm*24*Math.sin(w+y/768*3.1),dy=x=>{const u=(x-512)/512;return on*calm*(62*Math.abs(u)**1.3*Math.sin(w*1.0+1.1-Math.abs(u)*1.3)-16*Math.abs(Math.sin(w)))};
+  if(pad.width<W+4||pad.height<H+4){pad.width=Math.max(pad.width,W+4);pad.height=Math.max(pad.height,H+4)}
+  q.setTransform(1,0,0,1,0,0);q.clearRect(0,0,pad.width,pad.height);
+  for(let y=0;y<H;y+=st){const h=Math.min(st+1,H-y);q.drawImage(im,0,y,W,h,dx(y/z-MG)*z,y,W,h)}
+  const sq=1+on*.035*Math.sin(w*2),rr=d.r+on*.07*Math.sin(w*.5)*calm;
+  g2.save();g2.translate(d.x,d.y);g2.rotate(rr);g2.scale(f/z*(2-sq),f/z*sq);const cx=(512+MG)*z,cy=(384+MG)*z;
+  for(let x=0;x<W;x+=st){const v=Math.min(st+1,W-x);g2.drawImage(pad,x,0,v,H,x-cx,dy(x/z-MG)*z-cy,v,H)}
+  g2.restore();
+  if(d.wr>.02){ /* pincel: une la mano ya ondulada con el trazo */
+    const m=FIG[d.n].mano,hx=m[0]+dx(m[1]),X=(hx-512)*f*(2-sq),Y=(m[1]+dy(hx)-384)*f*sq,h=[d.x+X*Math.cos(rr)-Y*Math.sin(rr),d.y+X*Math.sin(rr)+Y*Math.cos(rr)];
+    const D=Math.hypot(h[0]-d.tip[0],h[1]-d.tip[1])||1,v=[(d.tip[0]-h[0])/D,(d.tip[1]-h[1])/D],R=Math.min(D,150*B.s),k=B.s,a=[h[0]+v[0]*R,h[1]+v[1]*R],o=[h[0]-v[0]*42*k,h[1]-v[1]*42*k],b=[a[0]-v[0]*24*k,a[1]-v[1]*24*k],nx=-v[1]*7*k,ny=v[0]*7*k;
+    g2.save();g2.globalAlpha=cl(d.wr*1.6,0,1);g2.strokeStyle=g2.fillStyle='#fff';g2.lineCap='round';g2.lineWidth=6*k;g2.beginPath();g2.moveTo(...o);g2.lineTo(...b);g2.stroke();
+    g2.beginPath();g2.moveTo(b[0]-nx*.5,b[1]-ny*.5);g2.quadraticCurveTo(b[0]-nx*1.5+v[0]*9*k,b[1]-ny*1.5+v[1]*9*k,...a);g2.quadraticCurveTo(b[0]+nx*1.5+v[0]*9*k,b[1]+ny*1.5+v[1]*9*k,b[0]+nx*.5,b[1]+ny*.5);g2.fill();g2.restore()}
+}
 
-  // Experiencia: cada año aparece suavemente al entrar en pantalla
-  (function(){
-    var jobs=document.querySelectorAll('.job');
-    if (!('IntersectionObserver' in window)){ jobs.forEach(function(j){j.classList.add('in');}); return; }
-    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }); },{threshold:.3});
-    jobs.forEach(function(j){ io.observe(j); });
-  })();
 
-  // Formulario: envía con Web3Forms sin salir de la página
-  (function(){
-    var f=document.getElementById('contactForm'), msg=document.getElementById('formMsg'), btn=f.querySelector('.send');
-    f.addEventListener('submit',function(e){
-      e.preventDefault(); msg.textContent='Enviando…'; btn.disabled=true;
-      var data=Object.fromEntries(new FormData(f));
-      fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
-        .then(function(r){ return r.json(); })
-        .then(function(d){
-          if(!d.success) throw 0;
-          f.reset(); msg.textContent='¡Gracias! Tu mensaje llegó. Te respondo pronto.';
-        })
-        .catch(function(){ msg.textContent='No se pudo enviar. Escribime directamente a josefinamercado1987@gmail.com.'; })
-        .finally(function(){ btn.disabled=false; });
-    });
-  })();
+function star(c,x,y,R,i){const w=rm.matches?1:.82+.18*Math.sin(T/700+i*1.9);R*=w*(rm.matches?1:seg(T,250+i*130,900+i*130));if(R<.5)return;c.save();c.translate(x,y);c.rotate(.12*Math.sin(i*5)+(rm.matches?0:Math.sin(T/1900+i)*.12));c.fillStyle='#fff';c.beginPath();c.moveTo(0,-R);for(const[a,b]of[[1,0],[0,1],[-1,0],[0,-1]])c.quadraticCurveTo((a||0)*R*.13+(a?0:b>0?R*.13:-R*.13),(b||0)*R*.13+(b?0:a>0?-R*.13:R*.13),a*R,b*R);c.fill();c.restore()}
+
+/* ---------- proceso: tres cajas que se pliegan con el scroll ---------- */
+const cp=$('cp'),c=cp.getContext('2d'),sec=$('proceso'),pin=$('pin'),li=[...document.querySelectorAll('#pasos li')];
+const END=3.5,BW=1.5,PH=.5,BLUE='#1D3F9C',YAW=[0,.13,-.09];let PR=0,pw=0,ph=0,pd=1;
+const amigo={n:0,x:0,y:0,vx:0,r:0,wr:0,tip:[0,0]};
+function sizeP(){pd=Math.min(devicePixelRatio||1,2);pw=pin.clientWidth;ph=pin.clientHeight;cp.width=pw*pd;cp.height=ph*pd}
+const prog=()=>rm.matches?END:cl((scrollY-sec.offsetTop)/(sec.offsetHeight-pin.clientHeight),0,1)*END;
+/* objetos que salen de cada caja (100 = un lado) */
+const OBJ=[c=>{ /* lupa con ojo: ver lo que otros no ven */
+   c.lineCap='round';c.strokeStyle='#fff';c.lineWidth=13;c.beginPath();c.moveTo(0,-38);c.lineTo(0,30);c.stroke();
+   c.fillStyle='#2B55BE';c.lineWidth=9;c.beginPath();c.arc(0,-80,41,0,7);c.fill();c.stroke();
+   c.fillStyle='#fff';c.beginPath();c.moveTo(-28,-80);c.quadraticCurveTo(0,-112,28,-80);c.quadraticCurveTo(0,-48,-28,-80);c.fill();c.fillStyle=BLUE;c.beginPath();c.arc(0,-80,10,0,7);c.fill();
+   c.lineWidth=4;for(let a=-2.5;a<-.5;a+=.46){c.beginPath();c.moveTo(Math.cos(a)*56,-80+Math.sin(a)*56);c.lineTo(Math.cos(a)*68,-80+Math.sin(a)*68);c.stroke()}},
+ c=>{ /* marco de encuadre: elegir qué queda adentro */
+   c.lineCap='butt';c.lineJoin='miter';c.strokeStyle='#fff';c.fillStyle='#2B55BE';c.lineWidth=10;c.fillRect(-46,-124,92,92);c.strokeRect(-46,-124,92,92);c.fillStyle='#fff';c.fillRect(-5,-32,10,60);
+   c.beginPath();c.arc(0,-78,17,0,7);c.fill();c.lineWidth=4;for(const[x,y]of[[-1,-1],[1,-1],[1,1],[-1,1]]){c.beginPath();c.moveTo(x*32,-78+y*18);c.lineTo(x*32,-78+y*32);c.lineTo(x*18,-78+y*32);c.stroke()}},
+ c=>{ /* mapa plegado con recorrido y pin */
+   const f=(p,k)=>{c.fillStyle=k;c.beginPath();p.forEach(a=>c.lineTo(...a));c.closePath();c.fill()};
+   f([[-66,-92],[-22,-108],[-22,-16],[-66,0]],'#fff');f([[-22,-108],[22,-92],[22,0],[-22,-16]],'#C3D1F5');f([[22,-92],[66,-108],[66,-16],[22,0]],'#fff');
+   c.strokeStyle=BLUE;c.lineWidth=4.5;c.lineCap='round';c.setLineDash([.1,9]);c.beginPath();c.moveTo(-52,-20);c.bezierCurveTo(-50,-74,-8,-70,0,-44);c.bezierCurveTo(8,-18,42,-24,44,-66);c.stroke();c.setLineDash([]);
+   c.fillStyle=BLUE;c.beginPath();c.arc(-52,-20,5,0,7);c.fill();
+   c.fillStyle='#fff';c.strokeStyle=BLUE;c.lineWidth=4;c.beginPath();c.moveTo(44,-66);c.bezierCurveTo(8,-102,20,-136,44,-136);c.bezierCurveTo(68,-136,80,-102,44,-66);c.fill();c.stroke();c.fillStyle=BLUE;c.beginPath();c.arc(44,-110,8,0,7);c.fill()}];
+/* gráfica impresa en el costado derecho */
+const PRINT=[c=>{for(const r of[8,17,26]){c.beginPath();c.arc(0,0,r,0,7);c.stroke()}},
+ c=>{c.strokeRect(-27,-21,54,42);c.beginPath();c.moveTo(-27,-7);c.lineTo(27,-7);c.moveTo(-9,-21);c.lineTo(-9,21);c.stroke()},
+ c=>{c.beginPath();c.moveTo(-34,18);c.lineTo(-12,18);c.lineTo(-12,-2);c.lineTo(14,-2);c.lineTo(14,-20);c.lineTo(34,-20);c.stroke();for(const[x,y]of[[-34,18],[1,-2],[34,-20]]){c.beginPath();c.arc(x,y,5,0,7);c.fill()}}];
+function caja(k,t,u,cx,by){
+  const al=k?seg(t,-.04,.1):1;if(al<=0)return;
+  const a=seg(t,.08,.38)*Math.PI/2,open=seg(t,.36,.5),shut=seg(t,.84,.98),b=mix(-.75*open,Math.PI/2,shut),up=seg(t,.44,.64)*(1-seg(t,.76,.88));
+  const yaw=-.84+YAW[k]+PR*.04,lift=(1-al)*.9,C=Math.cos(PH),S=Math.sin(PH),y0=k+lift;
+  const P=(x,y,z)=>{const X=x*Math.cos(yaw)-z*Math.sin(yaw),Z=x*Math.sin(yaw)+z*Math.cos(yaw);return[cx+X*u,by-(y+y0)*C*u+Z*S*u]};
+  const face=(p,col)=>{c.fillStyle=col;c.strokeStyle=BLUE;c.lineWidth=Math.max(1.6,u*.018);c.lineJoin='round';c.beginPath();p.forEach(q=>c.lineTo(...q));c.closePath();c.fill();c.stroke()};
+  c.globalAlpha=al;const h=BW/2;
+  face([P(-h,0,-h),P(h,0,-h),P(h,0,h),P(-h,0,h)],'#9DB4EC');
+  const sides=[0,1,2,3].map(i=>{const g=i*Math.PI/2,n=[Math.cos(g),Math.sin(g)],m=[-n[1],n[0]],fl=i%2?.42:h;
+    const at=(o,y,s)=>P(n[0]*o+m[0]*s,y,n[1]*o+m[1]*s),o1=h+Math.cos(a),y1=Math.sin(a),o2=o1+Math.cos(a+b)*fl,y2=y1+Math.sin(a+b)*fl,ins=i%2?.1:0;
+    return{i,front:n[0]*Math.sin(yaw)+n[1]*Math.cos(yaw)>0,lx:n[0]*Math.cos(yaw)-n[1]*Math.sin(yaw),side:[at(h,0,-h),at(h,0,h),at(o1,y1,h),at(o1,y1,-h)],flap:[at(o1,y1,-h),at(o1,y1,h),at(o2,y2,h-ins),at(o2,y2,-h+ins)]}});
+  const solid=seg(a,.7,1.5);
+  const lado=s=>{const col=s.front?(s.lx<0?'#fff':mix3(solid)):'#B4C6F2';face(s.side,col);
+    if(s.front&&solid>.02){const q=s.side,A=q[0][0]<q[1][0]?[q[0],q[1],q[3]]:[q[1],q[0],q[2]],[o,x,y]=A;c.save();c.globalAlpha=al*solid;
+      c.transform((x[0]-o[0])/150,(x[1]-o[1])/150,(o[0]-y[0])/100,(o[1]-y[1])/100,o[0],o[1]);
+      if(s.lx<0){c.translate(46,-17);c.scale(66/CAP,-66/CAP);c.fillStyle=BLUE;c.fill(GL[k+1][1]);c.strokeStyle=BLUE;c.lineWidth=45;c.stroke(GL[k+1][1])}
+      else{c.translate(75,-50);c.strokeStyle=c.fillStyle=BLUE;c.lineWidth=3;c.lineCap='round';PRINT[k](c)}c.restore()}};
+  const tapa=s=>{if(s.i%2&&b>1.35)return;face(s.flap,b>1.2?'#DCE6FC':s.front?'#DCE6FC':'#fff')};
+  const back=sides.filter(s=>!s.front),front=sides.filter(s=>s.front).sort((p,q)=>q.i%2-p.i%2);
+  back.forEach(lado);back.sort((p,q)=>q.i%2-p.i%2).forEach(tapa);
+  if(up>.01){const p=P(0,.25,0),z=u/100;c.save();c.translate(p[0],p[1]-up*u*.62+(rm.matches?0:Math.sin(T/600)*u*.03));c.scale(z*(.55+.45*up),z*(.55+.45*up));OBJ[k](c);c.restore()}
+  front.forEach(lado);front.forEach(tapa);c.globalAlpha=1;
+}
+const mix3=t=>`rgb(${[[220,195],[230,209],[252,245]].map(v=>Math.round(mix(v[0],v[1],t))).join()})`;
+function proceso(dt){
+  const top=sec.getBoundingClientRect().top;if(top>ph+2||top<-sec.offsetHeight)return;
+  const to=prog();PR=dt?mix(PR,to,1-Math.pow(.86,dt/16)):to;
+  const big=pw>820,u=Math.min(ph*.165,pw*(big?.14:.215)),cx=pw*(big?.36:.3),lx=pw*(big?.62:.585),by=ph*(big?.86:.82);
+  c.setTransform(1,0,0,1,0,0);c.drawImage(bg,0,0,cp.width,cp.height);c.setTransform(pd,0,0,pd,0,0);
+  [[.1,.34,24],[.56,.17,30],[.74,.29,16],[.93,.33,26],[.8,.13,13],[.07,.66,16],[.49,.4,13],[.2,.22,12]].forEach((a,i)=>star(c,a[0]*pw,a[1]*ph,a[2]*(big?.95:.62),i));
+  c.fillStyle='rgba(12,30,92,.45)';c.beginPath();c.ellipse(cx,by+u*.08,u*1.35*seg(PR,.1,.4),u*.62*seg(PR,.1,.4),0,0,7);c.fill();
+  for(let k=0;k<3;k++){const t=PR-k;caja(k,t,u,cx,by);
+    const v=seg(t,.26,.42),y=by-(k+.5)*Math.cos(PH)*u,ink=seg(t,.2,.45),x0=cx+u*1.2;li[k].style.opacity=v;
+    if(ink&&big){c.strokeStyle='#fff';c.lineWidth=1.5;c.beginPath();c.moveTo(x0,y);c.lineTo(mix(x0,lx-14,ink),y);c.stroke()}
+    li[k].style.transform=`translate(${lx}px,${y-(big?34:28)}px)`}
+  /* al final, un personaje festeja arriba de todo */
+  const q3=seg(PR,3,3.32);if(q3>0){const f=u*1.75/768,ty=by-3*Math.cos(PH)*u-346*f;const ox1=amigo.x;amigo.x=mix(cx+pw*.5,cx,q3);amigo.y=mix(ty-u*1.2,ty,q3)-Math.sin(q3*Math.PI)*u*.5;amigo.r=Math.sin(q3*Math.PI)*-.3;amigo.vx=mix(amigo.vx,amigo.x-ox1,.2);dancer(amigo,T,dt,c,f,pd)}
+}
+
+/* ---------- textos ---------- */
+const TX={es:{m0:'Diseño estratégico',m1:'Experiencia al cliente CX',m2:'Productos digitales UX',cta:'Hablemos',down:'Scrolleá',up:'Volver al inicio',rol:'Diseñadora Visual',h1:'Solución de problemas a partir de diseño y estrategias',proc:'Proceso',s1:'Paso 1',s2:'Paso 2',s3:'Paso 3',n1:'Diagnóstico',n2:'Estrategia',n3:'Implementación',
+ verp:'Ver proyectos',obras:'Proyectos creados',sel:'Una selección de productos digitales que diseñé: desde la investigación hasta la interfaz final.',vm:'Ver más',cita:['Estos son solo algunos de los proyectos en los que trabajé. Muchos son confidenciales y no pueden publicarse. Si querés conocer más, ','te espero en el contacto'],con:'Contacto',disp:'Disponible para que me contactes.',vb:'Ver Behance',vl:'Ver LinkedIn',fn:'Nombre',fm:'Mensaje',env:'Enviar mensaje',yendo:'Enviando…',llego:'¡Gracias! Tu mensaje llegó. Te respondo pronto.',listo:['No se pudo enviar. Mandámelo por ','mail',' o por '],gra:'Gracias por acompañarme en este viaje.',arr:'Volver arriba',pie:'© 2026 Josefina Mercado. Diseñado por mí. Ilustración: Open Doodles.',yo:'Sobre mí',cerrar:'Cerrar',cv:'Ver CV',yot:'Soy Josefina Mercado',bio:'Diseñadora en Comunicación Visual, de Neuquén. Hace 6 años trabajo en UX/UI creando productos digitales para fintech, seguros, salud y e‑commerce. Me interesa entender a las personas y volver simple lo complejo.',d1:'Formación',e1:'Universidad Nacional de La Plata. Diplomaturas en Marketing Digital y en Accesibilidad. Cursos de UX Research y UI Designer.',d2:'Experiencia',e2:'SOOFT Technology, Apex Global Mobility, OpenDev Pro, Sura y CoreBiz, entre otras.',d3:'Docencia',e3:'Doy clases en la universidad, en la carrera de Diseño Gráfico.',
+ o:['Defino quién es tu marca, qué la hace distinta y cómo se ve.','Escucho a tus clientes y mejoro los momentos en que se quedan o se van.','Diseño sitios, apps y tiendas claras y accesibles, probadas con personas.','Encuentro qué frena a tu marca y lo resuelvo, del diagnóstico a la implementación.']},
+en:{m0:'Strategic design',m1:'Customer experience CX',m2:'Digital products UX',cta:'Let’s talk',down:'Scroll',up:'Back to top',rol:'Visual Designer',h1:'Solving problems through design and strategy',proc:'Process',s1:'Step 1',s2:'Step 2',s3:'Step 3',n1:'Diagnosis',n2:'Strategy',n3:'Implementation',
+ verp:'See projects',obras:'Projects I’ve created',sel:'A selection of digital products I designed, from research to the final interface.',vm:'See more',cita:['These are just some of the projects I’ve worked on. Many are confidential and can’t be published. If you’d like to know more, ','get in touch'],con:'Contact',disp:'Available for you to reach out.',vb:'See Behance',vl:'See LinkedIn',fn:'Name',fm:'Message',env:'Send message',yendo:'Sending…',llego:'Thank you! Your message arrived. I’ll reply soon.',listo:['It couldn’t be sent. Send it to me by ','email',' or '],gra:'Thank you for joining me on this journey.',arr:'Back to top',pie:'© 2026 Josefina Mercado. Designed by me. Illustration: Open Doodles.',yo:'About',cerrar:'Close',cv:'See CV',yot:'I’m Josefina Mercado',bio:'I’m a visual communication designer from Neuquén, Argentina. For 6 years I’ve worked in UX/UI, creating digital products for fintech, insurance, health and e‑commerce. I like understanding people and making complex things simple.',d1:'Education',e1:'Universidad Nacional de La Plata. Diplomas in Digital Marketing and in Accessibility. UX Research and UI Designer courses.',d2:'Experience',e2:'SOOFT Technology, Apex Global Mobility, OpenDev Pro, Sura and CoreBiz, among others.',d3:'Teaching',e3:'I teach at university, in the Graphic Design program.',
+ o:['I define who your brand is, what sets it apart and how it looks.','I listen to your customers and improve the moments when they stay or leave.','I design clear, accessible sites, apps and stores, tested with people.','I find what holds your brand back and fix it, from diagnosis to implementation.']}};
+let lang='es',sel=3;try{if(localStorage.getItem('jm-lang')==='en')lang='en'}catch(e){}
+const corto=()=>partir($('ofrezco'),(rm.matches?TX[lang].rol+'. ':'')+TX[lang].o[sel]);
+function textos(){document.documentElement.lang=lang;document.querySelectorAll('[data-t]').forEach(e=>e.textContent=TX[lang][e.dataset.t]);textosObras();partir($('tit'),TX[lang].h1);partir($('rol'),TX[lang].rol);corto();for(const l of['es','en'])$(l).setAttribute('aria-pressed',l===lang);document.querySelectorAll('#menu [data-k]').forEach((b,i)=>b.setAttribute('aria-pressed',i===sel))}
+function partir(e,t){const c=document.createElement('span');t.split(' ').forEach((w,i)=>{const a=document.createElement('span'),b=document.createElement('i');a.className='w';b.textContent=w;b.style.setProperty('--n',i);a.append(b);c.append(a,' ')});e.replaceChildren(c)}
+
+/* ---------- formas: cada una son cuatro curvas, así cualquiera se transforma en otra ---------- */
+const recta=P=>P.map((p,i)=>{const n=P[(i+1)%4];return[p,[mix(p[0],n[0],1/3),mix(p[1],n[1],1/3)],[mix(p[0],n[0],2/3),mix(p[1],n[1],2/3)]]});
+const arco=(cx,cy,r,a,b)=>{const k=4/3*Math.tan((b-a)/4);return[[cx+r*Math.cos(a),cy+r*Math.sin(a)],[cx+r*(Math.cos(a)-k*Math.sin(a)),cy+r*(Math.sin(a)+k*Math.cos(a))],[cx+r*(Math.cos(b)+k*Math.sin(b)),cy+r*(Math.sin(b)-k*Math.cos(b))]]};
+const pi=Math.PI,F={cuadrado:recta([[0,0],[1,0],[1,1],[0,1]]),circulo:[5,7,9,11].map(i=>arco(.5,.5,.5,i*pi/4,(i+2)*pi/4)),rombo:recta([[.5,0],[1,.5],[.5,1],[0,.5]]),triangulo:recta([[0,1],[1,0],[1,1],[.5,1]]),
+hoja:[arco(1,1,1,1.25*pi,1.5*pi),arco(0,0,1,0,.25*pi),arco(0,0,1,.25*pi,.5*pi),arco(1,1,1,pi,1.25*pi)],cuarto:[arco(0,1,1,1.5*pi,1.75*pi),arco(0,1,1,1.75*pi,2*pi),...recta([[0,0],[0,0],[1,1],[0,1]]).slice(2)],
+estrella:[[.5,0],[1,.5],[.5,1],[0,.5]].map((p,i,a)=>{const n=a[(i+1)%4],k=.13;return[p,[mix(.5,p[0],k)+(n[0]-.5)*k*.6,mix(.5,p[1],k)+(n[1]-.5)*k*.6],[mix(.5,n[0],k)+(p[0]-.5)*k*.6,mix(.5,n[1],k)+(p[1]-.5)*k*.6]]}),
+arco:[...recta([[.5,0],[1,0],[1,1],[.5,1]]).slice(0,3),[[.5,1],[-.1667,1],[-.1667,0]]]};
+const giro=(f,n)=>{const g=p=>{let[x,y]=p;for(let i=0;i<n;i++)[x,y]=[1-y,x];return[x,y]};return f.map(s=>s.map(g))};
+F.cuarto[3]=[[0,1],[0,2/3],[0,1/3]];
+/* Pantone 2026-2027: Aqua Splash (color del año 2027), Princess Blue, Chili Pepper, Rosy Future, Anise Flower y Dragon Fire, sobre Cloud Dancer (color del año 2026) */
+const COLS=['#85CED1','#F37E9B','#F4E3B5','#01539D','#85CED1','#9B1C31','#FE652C','#85CED1','#F4E3B5','#F37E9B'],FAM=[['triangulo','rombo','estrella','triangulo'],['circulo','hoja','arco','cuarto'],['cuadrado','arco','cuadrado','cuadrado'],['cuadrado','cuadrado','estrella','circulo','triangulo','estrella','hoja','arco','cuarto']];
+const cube=t=>t<.5?4*t*t*t:1-(-2*t+2)**3/2,az=a=>a[Math.floor(Math.random()*a.length)];
+const cl2=$('lienzo'),x2=cl2.getContext('2d');let C=12,R=3,U=80,X0=0,Y0=0,fichas=[],marca,VW=0,VH=0,DP=1,mouse=null,espera=0,plan=[],fase=0;
+const forma=f=>giro(F[az(f)],Math.floor(Math.random()*4));
+function armar(){
+  VW=$('fijo').clientWidth;VH=$('fijo').clientHeight;DP=Math.min(devicePixelRatio||1,2);cl2.width=VW*DP;cl2.height=VH*DP;
+  const b=$('tablero').getBoundingClientRect(),f=$('fijo').getBoundingClientRect(),w=b.width,h=b.height,ancho=VW>980;
+  C=ancho?12:6;R=Math.max(4,Math.floor(h/(w/C)+.12));U=Math.min(w/C,h/R);if(ancho&&U*(C+1)<=w)C=Math.floor(w/U);X0=b.left-f.left+(w-U*C)/2;Y0=b.top-f.top+(h-U*R)/2;
+  /* lugares que las piezas dejan libres: uno para el título, otro para el texto corto [columna, fila, ancho, alto] */
+  const q=rm.matches;PZ=ancho?[C-3,R-1,3,1]:[0,R-1,4,1];ZONA=ancho?[[1,q?0:1,C-4,R>=5?3:2],[2,R-2-(R>=6&&!q?1:0),C-5,2]]:[[0,1,6,3],[0,R-4,6,3]];if(ancho&&R===5&&q)ZONA[0][3]=2;ZONA[2]=ZONA[0];
+  const mc=ancho?C-2:4,mr=ancho?1:0;fichas=[];let s=7;const act=q?ZONA:[ZONA[vista]];
+  const libres=[];for(let j=0;j<R;j++)for(let i=0;i<C;i++)if(!(i===mc&&j===mr)&&!en(PZ,i,j)&&!act.some(z=>en(z,i,j)))libres.push([i,j]);
+  const tope=Math.floor(.8*Math.min(...ZONA.map(z=>R*C-1-PZ[2]-z[2]*z[3])));libres.sort((a,b)=>rnd(a[0]*3.1+a[1]*7.7)-rnd(b[0]*3.1+b[1]*7.7));
+  marca={i:mc,j:mr,x:mc,y:mr,fija:1,col:'#01539D',f:F.circulo,g:F.circulo,m:1,k:0};
+  libres.slice(0,tope).forEach(([i,j])=>{s+=3;const v=rnd(s*9.1),fa=FAM[3],fo=giro(F[v<.42?'cuadrado':fa[3+Math.floor(rnd(s*5.3)*6)]],Math.floor(rnd(s*2.9)*4));fichas.push({i,j,x:i,y:j,col:COLS[Math.floor(rnd(s*1.7)*COLS.length)],f:fo,g:fo,m:1,k:0})});fichas.push(marca);
+  fichas.forEach(z=>{z.hi=z.i;z.hj=z.j;z.x=mc;z.y=mr;z.a=[mc,mr];z.t=-Math.hypot(z.i-mc,z.j-mr)*.05;z.d=.95});plan=[];fase=0;espera=2100;
+  armarTexto();
+  const v=$('verp');Object.assign(v.style,{left:X0+PZ[0]*U+'px',top:Y0+PZ[1]*U+'px',width:PZ[2]*U+'px',height:U+'px',fontSize:Math.min(U*.33,PZ[2]*U*.094)+'px'});setTimeout(()=>v.classList.add('on'),rm.matches?0:900);
+  mostrar(vista,650)}
+function armarTexto(){const ancho=VW>980;
+  [$('tit'),$('ofrezco'),$('rol')].forEach((e,n)=>{const[i,j,a,k]=ZONA[n],m=ancho?U*.16:0,W=U*a-m*2,H=U*k-U*.12;Object.assign(e.style,{left:X0+U*i+m+'px',top:Y0+U*j+U*.06+'px',width:W+'px',height:H+'px'});
+    let z=n===1?(ancho?Math.min(U*.36,38):U*.48):n?parseFloat($('tit').style.fontSize)*.8:Math.min(U*1.02,124);const c=e.firstChild;do{z*=.97;e.style.fontSize=z+'px'}while(z>15&&(c.offsetHeight>H||c.scrollWidth>W+1))});
+}
+const en=(z,i,j)=>i>=z[0]&&i<z[0]+z[2]&&j>=z[1]&&j<z[1]+z[3];
+/* cuánto se queda cada texto, en milisegundos: título 8 segundos, Diseñadora Visual 3 segundos (más lo que tarda en entrar), texto corto 20 segundos */
+const DURA=[8000,20000,3900],SIGUE=[2,0,1];let volver=0;let PZ=[0,0,0,0],ZONA=[],vista=0,reloj=0,tm;
+function mostrar(v,ret){const e=[$('tit'),$('ofrezco'),$('rol')];reloj=0;clearTimeout(tm);if(rm.matches)return e.forEach(x=>x.classList.add('on'));e.forEach((x,i)=>{if(i!==v)x.classList.remove('on')});tm=setTimeout(()=>e[v].classList.add('on'),ret)}
+/* cambio de texto: las piezas que ocupan el lugar nuevo se mudan al que quedó libre */
+function cambiar(v){if(v===vista||rm.matches){reloj=0;return}const de=ZONA[vista],a=ZONA[v];vista=v;const ocup=new Set(fichas.map(z=>z.hi+','+z.hj)),hueco=[];
+  for(let j=0;j<R;j++)for(let i=0;i<C;i++)if(!en(a,i,j)&&!en(PZ,i,j)&&!ocup.has(i+','+j))hueco.push([i,j]);
+  const peso=c=>en(de,c[0],c[1])?0:3;fichas.filter(z=>!z.fija&&en(a,z.hi,z.hj)).forEach(z=>{let b=0,m=1e9;hueco.forEach((c,n)=>{const d=Math.hypot(c[0]-z.hi,c[1]-z.hj)*.6+peso(c)+Math.random()*2;if(d<m){m=d;b=n}});const c=hueco.splice(b,1)[0];if(c)[z.hi,z.hj]=c});
+  plan=[];fase=0;espera=1900;fichas.forEach(z=>{if(z.fija)return;z.pi=z.pj=-1;ir(z,z.hi,z.hj,.95,.35+Math.random()*.3);if(Math.random()<.45)morf(z,forma(FAM[sel]),.3+Math.random()*.3)});mostrar(v,de===a?560:1050)}
+/* título, Diseñadora Visual, texto corto y otra vez el título */
+function avanzar(){const v=SIGUE[vista];if(vista===1)elegirNada();if(v===1){corto();armarTexto()}cambiar(v)}
+/* vuelve arriba y arranca la home como la primera vez */
+function inicio(){elegirNada();clearTimeout(tm);['tit','rol','ofrezco'].forEach(i=>$(i).classList.remove('on'));volver=1;scrollTo({top:0,behavior:rm.matches?'auto':'smooth'})}
+const ir=(z,i,j,d=.72,ret=0)=>{z.a=[z.x,z.y];z.i=i;z.j=j;z.t=-ret;z.d=d};
+const morf=(z,f,ret=0)=>{z.f=z.m>=1?z.g:mezcla(z);z.g=f;z.m=-ret};
+const mezcla=z=>{const m=cube(cl(z.m,0,1));return z.f.map((s,a)=>s.map((p,b)=>[mix(p[0],z.g[a][b][0],m),mix(p[1],z.g[a][b][1],m)]))};
+/* tres pasos de ida, los mismos tres de vuelta, y al final todo se compacta y se expande */
+function paso(){
+  if(fase<3){const ocup=new Map(fichas.map(z=>[z.i+','+z.j,z])),vac=[];for(let j=0;j<R;j++)for(let i=0;i<C;i++)if(!ocup.has(i+','+j)&&!en(PZ,i,j)&&!en(ZONA[vista],i,j))vac.push([i,j]);
+    const mov=[],usadas=new Set();vac.sort(()=>Math.random()-.5).slice(0,Math.max(3,Math.round(C*R/9))).forEach(([i,j])=>{const op=[];[[0,-1,5],[0,1,5],[-1,0,1],[1,0,1]].forEach(([a,b,w])=>{const z=ocup.get((i+a)+','+(j+b));if(z&&!z.fija&&!usadas.has(z)&&!(z.pi===i&&z.pj===j))for(let n=0;n<w;n++)op.push(z)});
+      if(!op.length)return;const z=az(op);usadas.add(z);mov.push([z,z.i,z.j]);z.pi=z.i;z.pj=z.j;ir(z,i,j,.72,Math.random()*.12)});plan.push(mov);espera=980}
+  else if(fase<6){plan.pop().forEach(([z,i,j])=>{z.pi=z.pj=-1;ir(z,i,j,.72,Math.random()*.12)});espera=980}
+  else{fichas.forEach(z=>{if(!z.fija&&Math.random()<.4)morf(z,forma(FAM[sel]),Math.hypot(z.i-marca.i,z.j-marca.j)*.06)});espera=1700}
+  const lib=fichas.filter(z=>!z.fija);if(fase<6)for(let n=0;n<2;n++)morf(az(lib),forma(FAM[sel]));fase=(fase+1)%7}
+function tablero(dt){
+  const alto=$('hero').offsetHeight-VH,s=rm.matches?0:cl(scrollY/Math.max(alto,1),0,1);if(rm.matches||s===0||s===1)document.body.classList.toggle('azul',rm.matches?scrollY>VH*.9:s===1);
+  if(scrollY>$('hero').offsetHeight)return;
+  if(volver&&scrollY<4){volver=0;vista=0;if(rm.matches)corto();armar()}
+  if(!rm.matches&&s<.02&&!$('yo').open){espera-=dt;reloj+=dt;if(reloj>DURA[vista])avanzar();else if(espera<=0)paso()}
+  x2.setTransform(DP,0,0,DP,0,0);x2.clearRect(0,0,VW,VH);const seq=dt/1000;
+  for(const z of fichas){if(z.t<1){z.t=Math.min(1,z.t+seq/z.d);const e=cube(cl(z.t,0,1));z.x=mix(z.a[0],z.i,e);z.y=mix(z.a[1],z.j,e)}if(z.m<1)z.m=Math.min(1,z.m+seq/.7);
+    if(rm.matches){z.x=z.i;z.y=z.j;z.m=z.t=1}
+    if(z.fija)continue;const cx=X0+(z.x+.5)*U,cy=Y0+(z.y+.5)*U;let k=0;if(mouse){const d=Math.hypot(mouse[0]-cx,mouse[1]-cy);k=cl(1-d/(U*2.1),0,1)}z.k=mix(z.k,k,.16);
+    const m=mezcla(z),e=1-z.k*.4,P=p=>[cx+(p[0]-.5)*U*e,cy+(p[1]-.5)*U*e];
+    x2.fillStyle=x2.strokeStyle=z.col;x2.lineWidth=.6;x2.beginPath();x2.moveTo(...P(m[0][0]));for(let i=0;i<4;i++){const n=(i+1)%4;x2.bezierCurveTo(...P(m[i][1]),...P(m[i][2]),...P(m[n][0]))}x2.fill();x2.stroke()}
+  /* el círculo JM crece con el scroll y se vuelve el fondo azul del proceso */
+  const g=s*s*(3-2*s),mx=X0+(marca.x+.5)*U,my=Y0+(marca.y+.5)*U,lejos=Math.hypot(Math.max(mx,VW-mx),Math.max(my,VH-my))+4,rad=mix(U/2,lejos,Math.pow(s,2.2)),cx=mx,cy=my;if(!rm.matches)document.body.classList.toggle('azul',s===1||rad>Math.hypot(Math.max(mx-VW*.08,VW*.92-mx),my-24));
+  x2.save();x2.beginPath();x2.arc(cx,cy,rad,0,7);x2.clip();x2.fillStyle='#01539D';x2.fillRect(0,0,VW,VH);if(s>0){x2.globalAlpha=cl(s/.4,0,1);x2.drawImage(bg,0,0,VW,VH);x2.globalAlpha=1}x2.restore();
+  const al=cl(1-(s-.25)/.3,0,1);if(al>0){const z=U*.4*(1+g*3);x2.globalAlpha=al;x2.fillStyle='#fff';x2.font=`600 ${z}px "Schibsted Grotesk",system-ui,sans-serif`;x2.textAlign='center';x2.textBaseline='alphabetic';x2.fillText('JM',cx,cy+z*.35);x2.globalAlpha=1}
+}
+function elegirNada(){if(sel!==3){sel=3;document.querySelectorAll('#menu [data-k]').forEach(b=>b.setAttribute('aria-pressed',false))}}
+/* menú: muestra la frase del servicio entre las formas, y las formas toman su familia */
+function elegir(k){volver=0;sel=sel===k?3:k;if(scrollY>8)scrollTo({top:0,behavior:rm.matches?'auto':'smooth'});const v=sel===3?0:1,ya=vista===v&&v===1;
+  const pon=()=>{textos();armarTexto()};if(ya&&!rm.matches){$('ofrezco').classList.remove('on');setTimeout(pon,500);mostrar(1,620)}else{if(v)pon();else document.querySelectorAll('#menu [data-k]').forEach(b=>b.setAttribute('aria-pressed',false));cambiar(v)}
+  fichas.forEach(z=>{if(!z.fija){const f=forma(FAM[sel]);if(rm.matches){z.f=z.g=f;z.m=1}else morf(z,f,.2+Math.abs(z.x-marca.x)*.05)}})}
+document.querySelectorAll('#menu [data-k]').forEach((b,i)=>b.onclick=()=>elegir(i));
+$('fijo').style.cursor='';
+const loc=e=>{const r=$('fijo').getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
+$('hero').onpointermove=e=>{mouse=e.pointerType==='mouse'?loc(e):null;$('fijo').style.cursor=mouse&&Math.hypot(X0+(marca.x+.5)*U-mouse[0],Y0+(marca.y+.5)*U-mouse[1])<U/2?'pointer':''};$('hero').onpointerleave=()=>{mouse=null};
+$('abrir').onclick=()=>$('yo').showModal();$('cerrar').onclick=()=>$('yo').close();$('yo').onclick=e=>{if(e.target===$('yo'))$('yo').close()};
+$('fijo').onclick=e=>{if(e.target.closest('a'))return;const p=loc(e);if(Math.hypot(X0+(marca.x+.5)*U-p[0],Y0+(marca.y+.5)*U-p[1])<U/2){avanzar();return}const z=fichas.find(z=>!z.fija&&Math.abs(X0+(z.x+.5)*U-p[0])<U/2&&Math.abs(Y0+(z.y+.5)*U-p[1])<U/2);if(z){morf(z,forma(FAM[sel]));z.col=az(COLS)}};
+$('marca').onclick=e=>{e.preventDefault();if(e.detail)$('marca').blur();inicio()};
+for(const l of['es','en'])$(l).onclick=()=>{lang=l;try{localStorage.setItem('jm-lang',l)}catch(e){}textos();armar()};
+function medir(){bg.width=innerWidth;bg.height=$('fijo').clientHeight;paintBg();sizeP();sizeW();armar()}
+const OBRAS=[ /* archivo, enlace, [título es, en], [detalle es, en], [segundo enlace es, en, url] */
+['vuelos-globales','https://www.behance.net/gallery/214366041/Vuelos-Globales',['Vuelos Globales','Vuelos Globales'],['App mobile · UX/UI','Mobile app · UX/UI'],['Ver prototipo','See prototype','https://www.behance.net/gallery/214473321/Prototipo-Vuelos-Globales']],
+['design-system','https://www.behance.net/gallery/214699613/Work-in-progress-Design-System',['Design System','Design System'],['Proyecto propio · Atomic Design','Personal project · Atomic Design']],
+['auditoria-bbva','https://www.behance.net/gallery/252510209/Auditoria-de-usabilidad-BBVA-App',['Auditoría de usabilidad','Usability audit'],['App BBVA Argentina · Research','BBVA Argentina app · Research']],
+['sura','https://www.behance.net/gallery/201702707/Proyecto-para-SURA-seguros',['Sura','Sura'],['Seguros · Plataforma web','Insurance · Web platform']],
+['cafe-martinez','https://www.behance.net/gallery/201707347/Proyecto-para-Corebiz-Caf-Martinez',['Café Martinez','Café Martinez'],['E-commerce · Mobile','E-commerce · Mobile']],
+['canguro','https://www.behance.net/gallery/89219879/Canguro-Website',['Canguro Envíos','Canguro Envíos'],['Cotizador web · UX/UI','Web quote tool · UX/UI']],
+['rosen-chile','https://www.behance.net/gallery/100813479/Rosen-Chile',['Rosen Chile','Rosen Chile'],['E-commerce · Desktop','E-commerce · Desktop']],
+['pupe','https://www.behance.net/gallery/100797997/PUPE-E-Commerce',['Pupé','Pupé'],['E-commerce · UX/UI','E-commerce · UX/UI']],
+['club-de-vino','https://www.behance.net/gallery/89153065/Nuevo-Club',['Club de Vino','Club de Vino'],['App · UX/UI','App · UX/UI']]];
+const gal=$('proyectos'),ol=$('obras'),cw=$('cw'),co=$('co'),w1=cw.getContext('2d'),w2=co.getContext('2d');
+ol.innerHTML=OBRAS.map(o=>`<li><a class="foto" tabindex="-1" aria-hidden="true" target="_blank" rel="noopener" href="${o[1]}"><img src="img/${o[0]}.webp" alt="" width="1200" height="900" loading="lazy" decoding="async"></a><h3></h3><p></p><a class="vm" target="_blank" rel="noopener" href="${o[1]}"></a></li>`).join('')+'<li class="cita"><span></span><a href="#contacto"></a>.</li>';
+const LI=[...ol.children].slice(0,-1),cita=ol.lastElementChild;
+function textosObras(){const k=lang==='en'?1:0,t=TX[lang];LI.forEach((e,i)=>{const o=OBRAS[i],a=e.querySelector('.vm');e.querySelector('h3').textContent=o[2][k];const p=e.querySelector('p');p.textContent=o[3][k];if(o[4]){const x=document.createElement('a');x.href=o[4][2];x.target='_blank';x.rel='noopener';x.textContent=o[4][k];p.append(' · ',x)}a.textContent=t.vm;a.setAttribute('aria-label',`${t.vm}: ${o[2][k]} (Behance)`)});cita.firstChild.textContent=t.cita[0];cita.children[1].textContent=t.cita[1];$('estado').replaceChildren()}
+let ww=0,wh=0,act=-1,sobre=-1,fila0=-1,tiempo=0;const guia={n:0,x:-200,y:300,vx:0,r:0,wr:0,tip:[0,0],salto:1,de:[0,0]};
+function sizeW(){ww=gal.clientWidth;wh=cw.clientHeight;for(const c of[cw,co]){c.width=ww*pd;c.height=wh*pd}}
+LI.forEach((e,i)=>{e.onpointermove=v=>{if(v.pointerType==='mouse')sobre=i};e.onpointerleave=()=>{sobre=-1};e.addEventListener('focusin',()=>{sobre=i});e.addEventListener('focusout',()=>{sobre=-1})});
+function galeria(dt){const g=gal.getBoundingClientRect(),cT=$('contacto').getBoundingClientRect().top;document.body.classList.toggle('solido',g.top<=60);document.body.classList.toggle('negro',cT<=70);$('next').style.opacity=cT<wh*.75?0:'';$('next').style.pointerEvents=cT<wh*.75?'none':'';
+  if(g.top>wh||g.bottom<0)return;
+  w1.setTransform(1,0,0,1,0,0);w1.drawImage(bg,0,0,cw.width,cw.height);w1.setTransform(pd,0,0,pd,0,0);
+  const es=ww>820?1:.75;if(ww>980)for(const[x,y,z]of[[.6,170,24],[.52,262,13],[.78,150,15]])star(w1,x*ww,g.top+y,z*es,z);LI.forEach((e,i)=>{const b=e.getBoundingClientRect();if(b.bottom>-80&&b.top<wh+80)star(w1,b.left+b.width*(.8+rnd(i+5)*.14),b.bottom+(rnd(i+21)-.35)*60,(9+rnd(i+40)*13)*es,i)});
+  /* tarjeta activa: en la fila que se ve, el personaje va de un proyecto al otro cada dos segundos; el mouse o el teclado mandan */
+  const R=LI.map(e=>e.getBoundingClientRect()),V=LI.map(e=>e.querySelector('.vm').getBoundingClientRect());let n=sobre;if(n>=0&&(V[n].top>wh-40||V[n].bottom<70))n=-1;
+  if(n<0){let p=V.findIndex(b=>b.bottom>150);if(p<0)p=LI.length-1;const t0=R[p].top,f=R.map((b,i)=>i).filter(i=>Math.abs(R[i].top-t0)<4);if(f[0]!==fila0){fila0=f[0];tiempo=0}else if(V[f[0]].top<wh)tiempo+=dt;n=f[Math.floor(tiempo/2100)%f.length]}
+  if(n!==act){act=n;LI.forEach((e,k)=>e.classList.toggle('on',k===n));guia.salto=0;guia.de=[guia.x,guia.y-g.top];guia.nuevo=1}
+  const a=LI[n].querySelector('.vm').getBoundingClientRect(),f=ww>820?Math.min(.215,ww*.000155):.2,bx=a.right+9,by=a.top+a.height/2,X=bx+(512-118)*f+34,Y=by+38;
+  if(guia.salto<1)guia.salto=Math.min(1,guia.salto+(dt||999)/720);const u=ease(guia.salto),h=Math.sin(guia.salto*Math.PI),ox=guia.x;
+  guia.x=mix(guia.de[0],X,u);guia.y=mix(guia.de[1]+g.top,Y,u)-h*70;guia.r=h*(X<guia.de[0]?-.22:.22);guia.vx=guia.x-ox;guia.tip=[bx+(dt?Math.sin(T/260)*3:0),by];guia.wr=mix(guia.wr,guia.salto>.88?1:0,dt?.22:1);
+  w2.setTransform(1,0,0,1,0,0);w2.clearRect(0,0,co.width,co.height);w2.setTransform(pd,0,0,pd,0,0);dancer(guia,T,dt,w2,f,pd)}
+/* ---------- contacto ---------- */
+const suave=()=>rm.matches?'auto':'smooth';
+document.querySelectorAll('a[href="#contacto"],a[href="#proyectos"]').forEach(a=>a.onclick=e=>{e.preventDefault();const d=$(a.getAttribute('href').slice(1));scrollTo({top:d.offsetTop+2,behavior:suave()});d.querySelector('h2').tabIndex=-1;d.querySelector('h2').focus({preventScroll:true})});
+$('arriba').onclick=inicio;
+$('form').onsubmit=e=>{e.preventDefault();const t=TX[lang].listo,n=$('nombre').value.trim(),m=$('mensaje').value.trim(),c=$('correo').value.trim(),cuerpo=`${m}\n\n${n}\n${c}`,p=$('estado'),L=(h,x)=>{const a=document.createElement('a');a.href=h;a.target='_blank';a.rel='noopener';a.textContent=x;return a};
+  const f=$('form'),btn=$('enviar');p.textContent=TX[lang].yendo;btn.disabled=true;
+  fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(f)))}).then(r=>r.json()).then(d=>{if(!d.success)throw 0;f.reset();p.textContent=TX[lang].llego}).catch(()=>{p.replaceChildren(t[0],L('mailto:josefinamercado1987@gmail.com?subject='+encodeURIComponent('Consulta de '+n)+'&body='+encodeURIComponent(cuerpo),t[1]),t[2],L('https://wa.me/5492995522353?text='+encodeURIComponent(cuerpo),'WhatsApp'),'.')}).finally(()=>{btn.disabled=false})};
+/* botón: baja al paso siguiente del proceso y al final vuelve arriba */
+const paradas=()=>(rm.matches?[sec.offsetTop]:[.66,1.66,2.66,END].map(p=>sec.offsetTop+p/END*(sec.offsetHeight-pin.clientHeight))).concat(filas()),filas=()=>{const y=[gal.offsetTop+2];LI.forEach(e=>{const t=gal.offsetTop+$('gal').offsetTop+e.offsetTop-96;if(t-y[y.length-1]>200)y.push(t)});return[...y,$('contacto').offsetTop+2]};let bt='';
+function boton(){const fin=!paradas().some(y=>y>scrollY+12),k=lang+fin;if(k===bt)return;bt=k;$('next').classList.toggle('up',fin);$('next').firstElementChild.textContent=TX[lang][fin?'up':'down']}
+$('next').onclick=()=>{const y=paradas().find(y=>y>scrollY+12);if(y==null)inicio();else scrollTo({top:y,behavior:suave()})};
+let sz='';addEventListener('resize',()=>{const s=document.documentElement.clientWidth+'x'+$('fijo').clientHeight;if(s!==sz){sz=s;medir()}});
+function frame(n){const dt=Math.min(40,n-last||16);last=n;T+=rm.matches?0:dt;tablero(dt);boton();proceso(rm.matches?0:dt);galeria(rm.matches?0:dt);requestAnimationFrame(frame)}
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({lang,sel,v:['nombre','correo','mensaje'].map(i=>$(i).value)}));
+const start=s=>{if(s?.lang)lang=s.lang;s?.v?.forEach((x,i)=>$(['nombre','correo','mensaje'][i]).value=x);if(s?.sel>=0)sel=s.sel;textos();medir();document.fonts?.ready.then(armar);requestAnimationFrame(frame)};
+hot?.ready?hot.ready(start):start(hot?.data);
+}
 </script>
 </body>
 </html>
