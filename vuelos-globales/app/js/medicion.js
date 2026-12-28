@@ -33,8 +33,15 @@
     s.async = true;
     s.src = "https://www.googletagmanager.com/gtag/js?id=" + ID;
     document.head.append(s);
+    // Sin publicidad ni detección automática de correo, teléfono o dirección
+    gtag("consent", "default", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
     gtag("js", new Date());
-    gtag("config", ID, { send_page_view: false });
+    gtag("config", ID, {
+      send_page_view: false,
+      allow_enhanced_conversions: false,
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false,
+    });
     evento("prototipo_abierto");
     pantalla(vista);
   };
