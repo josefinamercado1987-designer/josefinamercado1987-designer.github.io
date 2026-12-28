@@ -384,7 +384,7 @@ $('marca').onclick=e=>{e.preventDefault();if(e.detail)$('marca').blur();inicio()
 for(const l of['es','en'])$(l).onclick=()=>{lang=l;try{localStorage.setItem('jm-lang',l)}catch(e){}textos();armar()};
 function medir(){bg.width=innerWidth;bg.height=$('fijo').clientHeight;paintBg();sizeP();sizeW();armar()}
 const OBRAS=[ /* archivo, enlace, [título es, en], [detalle es, en], [segundo enlace es, en, url] */
-['vuelos-globales','/vuelos-globales/',['Vuelos Globales','Vuelos Globales'],['App mobile · UX/UI','Mobile app · UX/UI'],['Ver prototipo','See prototype','/vuelos-globales/#video']],
+['vuelos-globales','/vuelos-globales/',['Vuelos Globales','Vuelos Globales'],['App mobile · UX/UI','Mobile app · UX/UI'],['Ver prototipo','See prototype','/vuelos-globales/']],
 ['design-system','https://www.behance.net/gallery/214699613/Work-in-progress-Design-System',['Design System','Design System'],['Proyecto propio · Atomic Design','Personal project · Atomic Design']],
 ['auditoria-bbva','https://www.behance.net/gallery/252510209/Auditoria-de-usabilidad-BBVA-App',['Auditoría de usabilidad','Usability audit'],['App BBVA Argentina · Research','BBVA Argentina app · Research']],
 ['sura','https://www.behance.net/gallery/201702707/Proyecto-para-SURA-seguros',['Sura','Sura'],['Seguros · Plataforma web','Insurance · Web platform']],
