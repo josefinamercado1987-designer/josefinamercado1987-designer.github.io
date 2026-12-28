@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vuelos Globales, caso de producto | Josefina Mercado</title>
+<meta name="description" content="Caso de producto: del research a un prototipo funcional para buscar, comprar y hacer el check-in de un vuelo.">
+<meta property="og:title" content="Vuelos Globales, caso de producto">
+<meta property="og:description" content="Del research a un prototipo funcional que se puede usar en el navegador.">
+<meta property="og:image" content="https://josefinamercado.com.ar/vuelos-globales/img/portada.jpg">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1080">
+<meta property="og:url" content="https://josefinamercado.com.ar/vuelos-globales/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_AR">
+<meta name="author" content="Josefina Mercado">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://josefinamercado.com.ar/vuelos-globales/">
+<link rel="icon" href="app/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/caso.css">
+</head>
+<body>
+<a class="skip" href="#caso">Ir al contenido</a>
+<header class="hero">
+  <div class="w">
+    <nav class="top" aria-label="Principal"><a href="#caso"><img src="app/logo.svg" width="58" height="31" alt="">Vuelos Globales</a><a href="https://josefinamercado.com.ar" style="text-align:right">Josefina Mercado</a></nav>
+    <div class="g" id="caso">
+      <div>
+        <h1>Comprar un vuelo sin dudas al momento de pagar</h1>
+        <p class="lead">Investigué por qué las personas abandonan la compra de un pasaje y diseñé una app que responde esas dudas a tiempo. Es un prototipo que funciona: podés usarlo acá mismo.</p>
+        <div class="btns"><a class="btn" href="app/index.html">Abrir el prototipo</a><a class="btn o" href="#video">Ver el video</a></div>
+        <dl class="meta"><div><dt>Rol</dt><dd>Research, UX, UI y prototipo</dd></div><div><dt>Tipo</dt><dd>Proyecto de práctica</dd></div><div><dt>Herramientas</dt><dd>Figma, Maze, Dovetail, Claude</dd></div></dl>
+      </div>
+      <div class="pw"><div class="phone"><iframe src="app/index.html" title="Prototipo de Vuelos Globales" loading="lazy"></iframe></div><p class="cap">Prototipo en vivo. Tocá para usarlo.</p></div>
+    </div>
+  </div>
+</header>
+<main>
+<section id="video"><div class="w"><h2>El recorrido completo</h2><p class="lead" style="margin-bottom:36px">Todas las interacciones, de la búsqueda a la tarjeta de embarque. No tiene sonido: cada paso se explica con texto.</p>
+<video controls preload="metadata" poster="img/portada.jpg" src="video/vuelos-globales.mp4">Tu navegador no puede mostrar el video. <a href="video/vuelos-globales.mp4">Descargalo</a>.</video></div></section>
+
+<section class="tint"><div class="w"><h2>El problema aparece en la primera compra</h2>
+<p class="lead">La empresa y sus métricas son ficticias. Las entrevistas, los tests y la encuesta los hice con personas reales, en muestras chicas. Por eso leo estos números como indicios, no como conclusiones.</p>
+<div class="nums"><p><b>38,8</b>SUS de usuarios nuevos (n=4), en zona de usabilidad pobre</p><p><b>86,9</b>SUS de usuarios recurrentes (n=4), en zona excelente</p><p><b>55,9%</b>de clics fuera del camino esperado en Maze (n=2), aunque completaron la compra</p></div></div></section>
+
+<section><div class="w"><h2>De lo que escuché a lo que diseñé</h2><p class="lead">Cada decisión responde a una duda concreta de las entrevistas.</p>
+<div class="dec">
+<article><div><blockquote>“No sabía si me faltaban dos pasos o cinco”<cite>Participante nueva</cite></blockquote><h3>Un indicador de paso en toda la compra</h3><p>El encabezado muestra “Paso 2 de 4” y una barra que avanza. Si falta un dato, el error aparece junto al campo.</p></div><figure class="scr"><img src="img/errores.webp" alt="Datos del pasajero, paso 2 de 4, con avisos junto a los campos incompletos" loading="lazy"></figure></article>
+<article><div><blockquote>“Me quedé pensando si podía cancelar si algo cambiaba, no vi nada de eso ahí”<cite>Participante recurrente</cite></blockquote><h3>Cambios y cancelación, antes de pagar</h3><p>Las condiciones de cada vuelo se ven en el detalle y otra vez en el pago, junto con el aviso de pago protegido y el total final.</p></div><figure class="scr b"><img src="img/pago-largo.webp" alt="Pantalla de pago con los bloques Pago protegido y Antes de pagar" loading="lazy"></figure></article>
+<article><div><blockquote>“Tengo que entrar a cada uno para ver eso”<cite>Participante recurrente, sobre horarios y escalas</cite></blockquote><h3>Comparar sin abrir cada vuelo</h3><p>Cada tarjeta resume horario, escalas, duración y precio. Además, el asistente compara tres vuelos lado a lado.</p></div><figure class="scr"><img src="img/comparar.webp" alt="Tabla que compara tres vuelos por aerolínea, precio, escalas y equipaje" loading="lazy"></figure></article>
+</div></div></section>
+
+<section class="tint" style="padding-bottom:64px"><div class="w"><h2>Una app completa, no pantallas sueltas</h2><p class="lead">65 pantallas y estados, con vacíos, errores y confirmaciones incluidos.</p></div>
+<div class="row" tabindex="0" role="region" aria-label="Pantallas de la app">
+<figure><div class="scr"><img src="img/busqueda.webp" alt="" loading="lazy"></div><figcaption>Búsqueda</figcaption></figure><figure><div class="scr"><img src="img/tramos.webp" alt="" loading="lazy"></div><figcaption>Multidestino por tramos</figcaption></figure><figure><div class="scr"><img src="img/resultados.webp" alt="" loading="lazy"></div><figcaption>Resultados</figcaption></figure><figure><div class="scr"><img src="img/promos.webp" alt="" loading="lazy"></div><figcaption>Promos</figcaption></figure><figure><div class="scr"><img src="img/favoritos.webp" alt="" loading="lazy"></div><figcaption>Favoritos</figcaption></figure><figure><div class="scr"><img src="img/respuesta.webp" alt="" loading="lazy"></div><figcaption>Ayuda</figcaption></figure><figure><div class="scr"><img src="img/cuenta.webp" alt="" loading="lazy"></div><figcaption>Mi cuenta</figcaption></figure><figure><div class="scr"><img src="img/asientos.webp" alt="" loading="lazy"></div><figcaption>Elección de asientos</figcaption></figure><figure><div class="scr"><img src="img/embarque.webp" alt="" loading="lazy"></div><figcaption>Tarjeta de embarque</figcaption></figure>
+</div></section>
+
+<section><div class="w two"><div><h2>Accesible desde la app</h2><p class="lead">El texto grande, el contraste alto y la opción de reducir movimiento cambian toda la app, no una sola pantalla.</p><p style="margin-top:18px">El objetivo es cumplir WCAG 2.2 nivel AA. La revisión automática con axe no marcó fallas en las pantallas que recorrí. Falta probarla con personas que usan lector de pantalla.</p></div>
+<div class="pair"><figure class="scr"><img src="img/accesibilidad.webp" alt="Pantalla de accesibilidad con el contraste normal" loading="lazy"></figure><figure class="scr"><img src="img/contraste.webp" alt="La misma pantalla con contraste alto" loading="lazy"></figure></div></div></section>
+
+<section class="tint"><div class="w two"><div><h2>Cómo lo construí</h2><ol><li>Investigué con entrevistas, card sorting, tree testing, Maze y una encuesta.</li><li>Diseñé las pantallas y los componentes en Figma.</li><li>Llevé el diseño a código junto con Claude: yo definí los flujos, el diseño y las correcciones, y Claude escribió el código.</li><li>Revisé heurísticas, flujos y accesibilidad, y corregí lo que encontré.</li></ol></div>
+<div><h2>Qué falta</h2><ul><li>Probar el prototipo con usuarios nuevos y volver a medir el SUS.</li><li>Conectar el asistente a una IA real y evaluar sus respuestas. Hoy funciona con reglas.</li><li>Revisar los textos legales con un abogado.</li></ul></div></div></section>
+</main>
+<footer><div class="w"><h2>Josefina Mercado</h2><p>UX/UI · Product & Strategic Designer</p><p style="margin-top:12px"><a href="https://josefinamercado.com.ar">Portfolio</a><a href="https://www.linkedin.com/in/josefinamercado1987">LinkedIn</a><a href="https://www.behance.net/josefinamercado">Behance</a></p>
+<small>Vuelos Globales es un proyecto ficticio. Los vuelos, precios, descuentos, pagos y tarjetas de embarque son simulados. Las marcas y los logos pertenecen a sus dueños, que no participaron en el proyecto ni lo avalan.</small></div></footer>
+</body>
+</html>
