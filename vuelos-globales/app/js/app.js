@@ -1275,7 +1275,7 @@ ${stops()}
     pv() {
       return [
         head("Privacidad y mis datos"),
-        `<div class="fm" style="padding-top:20px"><div class="sum" style="margin-top:0"><b>${I("shield")}Tus datos son tuyos</b>Los usamos para emitir tus pasajes y avisarte cambios. No los vendemos.</div><h2 class="dh">Qué guarda este prototipo</h2><p>Tus viajes con los nombres de quienes viajan, favoritos y preferencias, solo en este dispositivo. El documento, el correo y el teléfono no se guardan.</p><h2 class="dh">Tus derechos</h2><p>Podés pedir acceso a tus datos y recibir respuesta en 10 días corridos. Para corregirlos o borrarlos, el plazo es de 5 días hábiles (Ley 25.326).</p><div class="gr" style="margin-top:18px"><button class="ar" data-a="mine">${I("description", 26)}<span><b>Ver mis datos</b></span>${I("arrow_forward_ios", 18)}</button><button class="ar" data-a="pd">${I("edit", 26)}<span><b>Corregir mis datos</b></span>${I("arrow_forward_ios", 18)}</button><button class="ar" data-a="wipeQ">${I("delete", 26)}<span><b>Borrar mis datos</b></span>${I("arrow_forward_ios", 18)}</button></div></div>`,
+        `<div class="fm" style="padding-top:20px"><div class="sum" style="margin-top:0"><b>${I("shield")}Tus datos son tuyos</b>Los usamos para emitir tus pasajes y avisarte cambios. No los vendemos.</div><h2 class="dh">Qué guarda este prototipo</h2><p>Tus viajes con los nombres de quienes viajan, favoritos y preferencias, solo en este dispositivo. El documento, el correo y el teléfono no se guardan.</p><h2 class="dh">Qué se mide</h2><p>Con Google Analytics contamos visitas y pantallas vistas, para mejorar el prototipo. Lo que escribís no se envía.</p><h2 class="dh">Tus derechos</h2><p>Podés pedir acceso a tus datos y recibir respuesta en 10 días corridos. Para corregirlos o borrarlos, el plazo es de 5 días hábiles (Ley 25.326).</p><div class="gr" style="margin-top:18px"><button class="ar" data-a="mine">${I("description", 26)}<span><b>Ver mis datos</b></span>${I("arrow_forward_ios", 18)}</button><button class="ar" data-a="pd">${I("edit", 26)}<span><b>Corregir mis datos</b></span>${I("arrow_forward_ios", 18)}</button><button class="ar" data-a="wipeQ">${I("delete", 26)}<span><b>Borrar mis datos</b></span>${I("arrow_forward_ios", 18)}</button></div></div>`,
         menu(4),
       ];
     },
@@ -1418,6 +1418,7 @@ ${stops()}
     const b = back1 || ORD.indexOf(v) < ORD.indexOf(S.v);
     back1 = 0;
     S.v = v;
+    window.medir?.(v);
     draw();
     stepWas = STP[v] || 0;
     const A = $("app");
@@ -1752,6 +1753,7 @@ ${stops()}
       "Guardamos lo mínimo para que la app te recuerde. No usamos publicidad de terceros.",
       [
         ["Qué se guarda", "Viajes con los nombres de quienes viajan, favoritos y preferencias."],
+        ["Qué se mide", "Visitas y pantallas vistas, con Google Analytics y sus cookies. Lo que escribís no se envía."],
         ["Cómo borrarlo", "Desde Privacidad y mis datos, cuando quieras."],
       ],
       ["VER Y GESTIONAR MIS DATOS", "pv"],
@@ -2550,6 +2552,7 @@ ${stops()}
       S.bk1 = c.k;
       S.px0 = c.sel[0];
       S.okc = 1;
+      window.medirCheckin?.();
       go("bp");
       S.okc = 0;
     },
