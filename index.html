@@ -64,6 +64,11 @@ nav [aria-pressed=true]::after{transform:none}
 #gal .cab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,21em);gap:18px 5vw;align-items:end;margin:clamp(24px,5vh,56px) 0 clamp(34px,6vh,64px)}
 #obras{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:104px 28px}
 #obras .foto{display:block;aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:#16327f}
+#obras li{position:relative}
+.nuevo{position:absolute;z-index:3;left:14px;top:-37px;display:inline-flex;align-items:center;gap:9px;min-height:48px;padding:0 20px 0 15px;border-radius:99px;background:#FE652C;color:#111;font-size:16px;font-weight:700;letter-spacing:-.01em;text-decoration:none;white-space:nowrap;box-shadow:0 6px 18px #0b1f5c66;transition:background .3s;animation:nv 3.2s ease-in-out infinite}.nuevo svg{flex:none;animation:nvs 3.2s ease-in-out infinite}.nuevo:focus-visible{outline-color:#fff}
+@keyframes nv{0%,70%,100%{transform:none}78%{transform:translateY(-5px) rotate(-1.5deg)}88%{transform:translateY(1px)}}@keyframes nvs{0%,65%{transform:none}90%,100%{transform:rotate(180deg)}}
+@media(hover:hover){.nuevo:hover{background:#fff}}
+@media(max-width:360px){.nuevo{left:0;font-size:14px;gap:7px;padding:0 12px 0 10px}}
 #obras img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
 #obras h3{margin:18px 0 0;font:400 clamp(25px,2.2vw,34px)/1.1 "Bodoni Moda",Didot,serif}
 #obras li p{margin:5px 0 14px;font-size:15px}#obras li p a{color:inherit;text-underline-offset:4px}
@@ -390,8 +395,9 @@ const OBRAS=[ /* archivo, enlace, [título es, en], [detalle es, en], [segundo e
 ['club-de-vino','https://www.behance.net/gallery/89153065/Nuevo-Club',['Club de Vino','Club de Vino'],['App · UX/UI','App · UX/UI']]];
 const gal=$('proyectos'),ol=$('obras'),cw=$('cw'),co=$('co'),w1=cw.getContext('2d'),w2=co.getContext('2d');
 ol.innerHTML=OBRAS.map(o=>`<li><a class="foto" tabindex="-1" aria-hidden="true" target="_blank" rel="noopener" href="${o[1]}"><img src="img/${o[0]}.webp" alt="" width="1200" height="900" loading="lazy" decoding="async"></a><h3></h3><p></p><a class="vm" target="_blank" rel="noopener" href="${o[1]}"></a></li>`).join('')+'<li class="cita"><span></span><a href="#contacto"></a>.</li>';
+ol.children[0].insertAdjacentHTML('afterbegin','<a class="nuevo" href="/vuelos-globales/" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c1 7.6 4.4 11 12 12-7.6 1-11 4.4-12 12-1-7.6-4.4-11-12-12 7.6-1 11-4.4 12-12z"/></svg><span></span></a>');
 const LI=[...ol.children].slice(0,-1),cita=ol.lastElementChild;
-function textosObras(){const k=lang==='en'?1:0,t=TX[lang];LI.forEach((e,i)=>{const o=OBRAS[i],a=e.querySelector('.vm');e.querySelector('h3').textContent=o[2][k];const p=e.querySelector('p');p.textContent=o[3][k];if(o[4]){const x=document.createElement('a');x.href=o[4][2];x.target='_blank';x.rel='noopener';x.textContent=o[4][k];p.append(' · ',x)}a.textContent=t.vm;a.setAttribute('aria-label',`${t.vm}: ${o[2][k]} (Behance)`)});cita.firstChild.textContent=t.cita[0];cita.children[1].textContent=t.cita[1];$('estado').replaceChildren()}
+function textosObras(){const k=lang==='en'?1:0,t=TX[lang];ol.querySelector('.nuevo span').textContent=['¡Nuevo! Mirá el proyecto completo','New! See the full project'][k];LI.forEach((e,i)=>{const o=OBRAS[i],a=e.querySelector('.vm');e.querySelector('h3').textContent=o[2][k];const p=e.querySelector('p');p.textContent=o[3][k];if(o[4]){const x=document.createElement('a');x.href=o[4][2];x.target='_blank';x.rel='noopener';x.textContent=o[4][k];p.append(' · ',x)}a.textContent=t.vm;a.setAttribute('aria-label',`${t.vm}: ${o[2][k]} (Behance)`)});cita.firstChild.textContent=t.cita[0];cita.children[1].textContent=t.cita[1];$('estado').replaceChildren()}
 let ww=0,wh=0,act=-1,sobre=-1,fila0=-1,tiempo=0;const guia={n:0,x:-200,y:300,vx:0,r:0,wr:0,tip:[0,0],salto:1,de:[0,0]};
 function sizeW(){ww=gal.clientWidth;wh=cw.clientHeight;for(const c of[cw,co]){c.width=ww*pd;c.height=wh*pd}}
 LI.forEach((e,i)=>{e.onpointermove=v=>{if(v.pointerType==='mouse')sobre=i};e.onpointerleave=()=>{sobre=-1};e.addEventListener('focusin',()=>{sobre=i});e.addEventListener('focusout',()=>{sobre=-1})});
